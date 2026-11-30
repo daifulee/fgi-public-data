@@ -1,15 +1,15 @@
 {
- "fetched_utc": "2026-11-28T08:39:31Z",
- "cnn_timestamp": "2026-11-27T23:59:59Z",
- "score": 24.8857142857143,
- "rating": "extreme fear",
- "previous_close": 15.5967450271248,
- "previous_1_week": 18.5873840445269,
- "previous_1_month": 32.8857142857143,
- "previous_1_year": 17.657142857142862,
+ "fetched_utc": "2026-11-30T17:50:50Z",
+ "cnn_timestamp": "2026-11-30T17:47:08Z",
+ "score": 31.2,
+ "rating": "fear",
+ "previous_close": 24.8857142857143,
+ "previous_1_week": 14.8805860805861,
+ "previous_1_month": 26.3193277310924,
+ "previous_1_year": 21.771428571428572,
  "window_last_point": {
-  "cnn_timestamp_utc": "2026-11-27T23:59:59Z",
-  "FGI": 24.8857
+  "cnn_timestamp_utc": "2026-11-30T17:47:08Z",
+  "FGI": 31.2
  },
  "note": "score 는 CNN 장중 잠정값일 수 있음. 레인 신호는 입력 CSV 의 완결 세션 값만 사용. 모의 관찰 전용 · 신호 ≠ 자본"
 }
