@@ -1,9 +1,10 @@
 {
  "order": {
   "job_id": "2026-11-27@2e32e489ccfe",
-  "run_id": "gh-46477762465-1",
+  "run_id": "gh-46480241420-1",
   "attempts": [
-   "gh-46477762465-1"
+   "gh-46477762465-1",
+   "gh-46480241420-1"
   ],
   "started_utc": "2026-11-30T17:50:50Z",
   "input": "MULTI_FGI_2011_2026_input.csv",
@@ -37,31 +38,32 @@
   "수집": {
    "status": "성공",
    "reason": "완결 세션·R1~R3·소거 금지 통과",
-   "at_utc": "2026-11-30T17:50:50Z",
+   "at_utc": "2026-11-30T18:04:36Z",
    "resumed": false,
-   "sec": 2.15,
+   "sec": 2.08,
    "secrets": []
   },
   "입력검증": {
    "status": "성공",
    "reason": "입력 최종일 2026-11-27 (3일 경과, 한도 4일)",
-   "at_utc": "2026-11-30T17:50:50Z",
+   "at_utc": "2026-11-30T18:04:36Z",
    "sec": 0.0,
    "secrets": []
   },
   "시계열": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-11-30T17:50:51Z",
-   "sec": 0.44,
+   "at_utc": "2026-11-30T18:04:37Z",
+   "sec": 0.58,
    "secrets": []
   },
   "실행": {
    "status": "성공",
    "reason": "자료 2026-11-27 · 종목 5 · 변동 0건 · Discord 는 결과 검증 후 별도 단계",
    "at_utc": "2026-11-30T17:50:51Z",
-   "sec": 0.97,
-   "secrets": []
+   "sec": 0.08,
+   "secrets": [],
+   "resumed_by": "gh-46480241420-1"
   },
   "결과검증": {
    "status": "성공",
@@ -70,22 +72,40 @@
    "checks": 13,
    "failed": 0,
    "warnings": [],
-   "sec": 0.28,
+   "sec": 0.05,
    "secrets": []
   },
   "렌더": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-11-30T17:50:54Z",
-   "sec": 0.15,
+   "at_utc": "2026-11-30T18:04:39Z",
+   "sec": 0.17,
    "secrets": []
   },
   "확정": {
    "status": "성공",
    "reason": "main 에 검증본 저장",
-   "at_utc": "2026-11-30T17:50:56Z",
-   "sec": 1.15,
+   "at_utc": "2026-11-30T18:04:41Z",
+   "sec": 1.13,
    "secrets": []
+  },
+  "발행": {
+   "status": "성공",
+   "reason": "",
+   "at_utc": "2026-11-30T17:51:02Z",
+   "sec": 6.55,
+   "secrets": [
+    "PUBLIC_REPO_PAT"
+   ]
+  },
+  "알림": {
+   "status": "생략",
+   "reason": "변동 없음",
+   "at_utc": "2026-11-30T17:51:04Z",
+   "sec": 0.06,
+   "secrets": [
+    "DISCORD_WEBHOOK_URL"
+   ]
   }
  },
  "overall": {
@@ -95,6 +115,6 @@
   "reason": "",
   "resume_from": "없음 (완료)",
   "resume_note": "같은 작업(job_id)으로 재시도하면 lane-checkpoint 브랜치의 세이브 포인트를 읽어 이미 성공한 단계는 건너뛴다",
-  "at_utc": "2026-11-30T17:50:54Z"
+  "at_utc": "2026-11-30T18:04:39Z"
  }
 }
