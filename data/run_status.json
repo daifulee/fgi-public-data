@@ -1,89 +1,93 @@
 {
  "order": {
   "job_id": "2026-11-30@705fba7f9488",
-  "run_id": "gh-46568763542-1",
+  "run_id": "gh-46697479945-1",
   "attempts": [
-   "gh-46568763542-1"
+   "gh-46697479945-1"
   ],
-  "started_utc": "2026-12-01T03:28:45Z",
+  "started_utc": "2026-12-01T16:58:07Z",
   "input": "MULTI_FGI_2011_2026_input.csv",
   "input_sha256": "705fba7f9488cd071cd1637379a11435014cecbb3460deaa079257f6de33e9be",
-  "registry_sha256": "71c794b3ad8c771c97050dceff795131b304f81671b1946efc80a943e85f6cb4",
-  "engine_sha256": "c9e993d7b7a16930bf7573c5c76e4f07da13bfb732b128f92f1e740126133aff",
+  "registry_sha256": "a4d6363a8a3f5f885d9389a765b4fa8eacf8d4a98657f408abe7446df4358590",
+  "engine_sha256": "be5792347b4828f97703dc5b22f73d27a8cfc1b876c9b6711a530a750959e371",
   "code": {
    "fgi_daily_fetch.py": "14b2e3ef2140",
-   "fgi_history_export.py": "52f619fd5de0",
-   "fgi_daily_run.py": "83fe149b411e",
-   "fgi_validate.py": "7ccc3aa8507e",
-   "fgi_engine_v3.py": "c9e993d7b7a1",
-   "fgi_brief_html.py": "470ad8853764",
-   "fgi_publish_public.py": "c38957ca53de",
-   "fgi_status.py": "6d4812c38eb7",
-   "fgi_lane.py": "b270fee86699",
-   "fgi_alert.py": "17018b4ece36",
+   "fgi_history_export.py": "ec2948b0c185",
+   "fgi_daily_run.py": "2510b7a02466",
+   "fgi_validate.py": "346f4147290f",
+   "fgi_engine_v3.py": "be5792347b48",
+   "fgi_brief_html.py": "293541e3fc04",
+   "fgi_publish_public.py": "e79ae2160375",
+   "fgi_status.py": "db65fbb0dd42",
+   "fgi_lane.py": "2c86cee63540",
+   "fgi_alert.py": "b842ae9b1317",
    "fgi_crisis_board.py": "9f45df18f23e",
-   "fgi_crisis_shadow.py": "454a658dacee",
-   "fgi_gld_macro.py": "7558f7e828e8",
-   "CRISIS_BOARD_CONFIG.json": "82c35c4bb5d7",
+   "fgi_crisis_shadow.py": "79d7ee03745c",
+   "fgi_gld_macro.py": "840d4b087bd4",
+   "CRISIS_BOARD_CONFIG.json": "2e45163d3ed3",
    "GLD_MACRO_CONFIG.json": "c6618cf855aa",
    "fgi_watch.py": "c1292789047c",
    "WATCH_CALENDAR.json": "c97ae150c5b6",
-   "ALLOCATION_RECO.json": "2eca3e1970f3"
+   "ALLOCATION_RECO.json": "2eca3e1970f3",
+   "fgi_forward.py": "4fc97cbbbff2",
+   "FORWARD_OBS.json": "51ebcdc8cec2"
   },
-  "data_date": "2026-11-30"
+  "data_date": "2026-11-30",
+  "restart_reason": "코드 변경: CRISIS_BOARD_CONFIG.json, FORWARD_OBS.json, fgi_alert.py, fgi_brief_html.py, fgi_crisis_shadow.py, fgi_daily_run.py"
  },
  "stages": {
   "수집": {
    "status": "성공",
    "reason": "완결 세션·R1~R3·소거 금지 통과",
-   "at_utc": "2026-12-01T03:28:45Z",
+   "at_utc": "2026-12-01T16:58:07Z",
    "resumed": false,
-   "sec": 2.48,
+   "sec": 2.39,
    "secrets": []
   },
   "입력검증": {
    "status": "성공",
    "reason": "입력 최종일 2026-11-30 (1일 경과, 한도 4일)",
-   "at_utc": "2026-12-01T03:28:45Z",
+   "at_utc": "2026-12-01T16:58:07Z",
    "sec": 0.0,
    "secrets": []
   },
   "시계열": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-12-01T03:28:45Z",
-   "sec": 0.43,
+   "at_utc": "2026-12-01T16:58:08Z",
+   "sec": 0.61,
    "secrets": []
   },
   "실행": {
    "status": "성공",
-   "reason": "자료 2026-11-30 · 종목 5 · 변동 1건 · Discord 는 결과 검증 후 별도 단계",
-   "at_utc": "2026-12-01T03:28:46Z",
-   "sec": 0.82,
+   "reason": "자료 2026-11-30 · 종목 5 · 변동 0건 · Discord 는 결과 검증 후 별도 단계",
+   "at_utc": "2026-12-01T16:58:09Z",
+   "sec": 1.6,
    "secrets": []
   },
   "결과검증": {
    "status": "성공",
    "reason": "18개 항목 통과",
-   "at_utc": "2026-12-01T03:28:48Z",
+   "at_utc": "2026-12-01T16:58:12Z",
    "checks": 18,
    "failed": 0,
    "warnings": [],
-   "sec": 0.46,
+   "validated_fp": "5b135951d03c87084d92c7d3965b45b01396ec7607c78c1675b88b4dd2990062",
+   "sec": 0.48,
    "secrets": []
   },
   "렌더": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-12-01T03:28:50Z",
-   "sec": 0.13,
+   "at_utc": "2026-12-01T16:58:14Z",
+   "sec": 0.14,
    "secrets": []
   },
   "확정": {
    "status": "성공",
    "reason": "main 에 검증본 저장",
-   "at_utc": "2026-12-01T03:28:51Z",
-   "sec": 1.3,
+   "at_utc": "2026-12-01T16:58:15Z",
+   "sec": 1.62,
    "secrets": []
   }
  },
@@ -94,6 +98,6 @@
   "reason": "",
   "resume_from": "없음 (완료)",
   "resume_note": "같은 작업(job_id)으로 재시도하면 lane-checkpoint 브랜치의 세이브 포인트를 읽어 이미 성공한 단계는 건너뛴다",
-  "at_utc": "2026-12-01T03:28:50Z"
+  "at_utc": "2026-12-01T16:58:14Z"
  }
 }
