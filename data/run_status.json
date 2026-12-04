@@ -1,9 +1,10 @@
 {
  "order": {
   "job_id": "2026-12-02@6f5a81a765f8",
-  "run_id": "gh-46984038852-1",
+  "run_id": "gh-47245558352-1",
   "attempts": [
-   "gh-46984038852-1"
+   "gh-46984038852-1",
+   "gh-47245558352-1"
   ],
   "started_utc": "2026-12-02T22:21:19Z",
   "input": "MULTI_FGI_2011_2026_input.csv",
@@ -38,31 +39,32 @@
   "수집": {
    "status": "성공",
    "reason": "완결 세션·R1~R3·소거 금지 통과",
-   "at_utc": "2026-12-02T22:21:19Z",
+   "at_utc": "2026-12-04T01:41:37Z",
    "resumed": false,
-   "sec": 3.47,
+   "sec": 2.65,
    "secrets": []
   },
   "입력검증": {
    "status": "성공",
-   "reason": "입력 최종일 2026-12-02 (0일 경과, 한도 4일)",
-   "at_utc": "2026-12-02T22:21:19Z",
+   "reason": "입력 최종일 2026-12-02 (2일 경과, 한도 4일)",
+   "at_utc": "2026-12-04T01:41:37Z",
    "sec": 0.0,
    "secrets": []
   },
   "시계열": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-12-02T22:21:19Z",
-   "sec": 0.57,
+   "at_utc": "2026-12-04T01:41:37Z",
+   "sec": 0.51,
    "secrets": []
   },
   "실행": {
    "status": "성공",
    "reason": "자료 2026-12-02 · 종목 5 · 변동 1건 · Discord 는 결과 검증 후 별도 단계",
    "at_utc": "2026-12-02T22:21:20Z",
-   "sec": 1.06,
-   "secrets": []
+   "sec": 0.06,
+   "secrets": [],
+   "resumed_by": "gh-47245558352-1"
   },
   "결과검증": {
    "status": "성공",
@@ -72,22 +74,40 @@
    "failed": 0,
    "warnings": [],
    "validated_fp": "b3a53bf8ee713cccc9af9e343798673149002857fc9fdcbc195c4f17265da3df",
-   "sec": 0.42,
+   "sec": 0.04,
    "secrets": []
   },
   "렌더": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-12-02T22:21:23Z",
-   "sec": 0.13,
+   "at_utc": "2026-12-04T01:41:40Z",
+   "sec": 0.16,
    "secrets": []
   },
   "확정": {
    "status": "성공",
    "reason": "main 에 검증본 저장",
-   "at_utc": "2026-12-02T22:21:25Z",
-   "sec": 1.65,
+   "at_utc": "2026-12-04T01:41:42Z",
+   "sec": 1.71,
    "secrets": []
+  },
+  "발행": {
+   "status": "성공",
+   "reason": "",
+   "at_utc": "2026-12-02T22:21:34Z",
+   "sec": 8.76,
+   "secrets": [
+    "PUBLIC_REPO_PAT"
+   ]
+  },
+  "알림": {
+   "status": "성공",
+   "reason": "전송 완료 (메시지 1577812004884840580) PDBC 구간: 🟡 보유 유지 → 🔒 매도 불가",
+   "at_utc": "2026-12-02T22:21:36Z",
+   "sec": 0.55,
+   "secrets": [
+    "DISCORD_WEBHOOK_URL"
+   ]
   }
  },
  "overall": {
@@ -97,6 +117,6 @@
   "reason": "",
   "resume_from": "없음 (완료)",
   "resume_note": "같은 작업(job_id)으로 재시도하면 lane-checkpoint 브랜치의 세이브 포인트를 읽어 이미 성공한 단계는 건너뛴다",
-  "at_utc": "2026-12-02T22:21:23Z"
+  "at_utc": "2026-12-04T01:41:40Z"
  }
 }
