@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-05T08:44:03.746984+00:00",
+ "run_utc": "2026-12-07T15:00:37.452665+00:00",
  "data_date": "2026-12-04",
  "engine": "fgi_engine_v3.py",
  "tickers": {
@@ -85,8 +85,8 @@
    "divergence": null,
    "fgi": 39.83,
    "close": 13.31,
-   "ma": 17.84,
-   "vs_ma_pct": -0.254,
+   "ma": 13.41,
+   "vs_ma_pct": -0.0078,
    "late": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2025-10-16, 285세션 경과) / ⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +28.2)",
    "late_buy": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2025-10-16, 285세션 경과)",
    "late_sell": "⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +28.2)",
@@ -96,10 +96,10 @@
    "zone": "🟡 보유 유지 — 게이트는 열렸으나(추세 아래) 심리 공포·중립 · 매도선까지 +28.2",
    "pending": null,
    "imminence": "매도선 68까지 +28.2 (추세 아래 → 유효)",
-   "equity": 16566.0,
-   "cagr": 0.0426,
-   "mdd": -0.3463,
-   "bh_cagr": 0.0138,
+   "equity": 22087.34,
+   "cagr": 0.0677,
+   "mdd": -0.3409,
+   "bh_cagr": 0.0382,
    "round_trips": 11,
    "last_trade": {
     "date": "2025-10-17",
@@ -108,9 +108,9 @@
     "sold": "SGOV",
     "bought": "PDBC",
     "reason": "fear",
-    "gross": 15834.786730651602,
-    "fees": 31.653738674571287,
-    "net": 15803.13299197703
+    "gross": 15834.778674276346,
+    "fees": 31.653722569877573,
+    "net": 15803.124951706468
    },
    "rule": "24/68·MA200",
    "time_reentry": null,
@@ -124,25 +124,25 @@
  "real_as_of": null,
  "divergence": [],
  "order": {
-  "job_id": "2026-12-04@066ed4c9c427",
-  "run_id": "gh-47500580159-1",
+  "job_id": "2026-12-04@66b82b11cad0",
+  "run_id": "gh-47848601780-1",
   "attempts": [
-   "gh-47500580159-1"
+   "gh-47848601780-1"
   ],
-  "started_utc": "2026-12-05T08:44:03Z",
+  "started_utc": "2026-12-07T15:00:36Z",
   "input": "MULTI_FGI_2011_2026_input.csv",
-  "input_sha256": "066ed4c9c427d2a769abddcae8d1748e74a94ab496b4611cfcae09416973f9a5",
+  "input_sha256": "66b82b11cad0b5e686af21ba649bc19e8db16fed7ce5693e4ac1cdef7fc84e56",
   "registry_sha256": "7b144cbf103df756b72d83ddad5f3f5645ab3fa8e915474f45a1e830098b15f3",
   "engine_sha256": "be5792347b4828f97703dc5b22f73d27a8cfc1b876c9b6711a530a750959e371",
   "code": {
-   "fgi_daily_fetch.py": "0a15a4aac759",
+   "fgi_daily_fetch.py": "97611425d6b4",
    "fgi_history_export.py": "ec2948b0c185",
    "fgi_daily_run.py": "2d72babbb0ed",
    "fgi_validate.py": "346f4147290f",
    "fgi_engine_v3.py": "be5792347b48",
-   "fgi_brief_html.py": "593f65fa2a21",
+   "fgi_brief_html.py": "186b44e9b22e",
    "fgi_publish_public.py": "e79ae2160375",
-   "fgi_status.py": "db65fbb0dd42",
+   "fgi_status.py": "207ee1805799",
    "fgi_lane.py": "2c86cee63540",
    "fgi_alert.py": "b842ae9b1317",
    "fgi_crisis_board.py": "9f45df18f23e",
@@ -154,7 +154,8 @@
    "WATCH_CALENDAR.json": "c97ae150c5b6",
    "ALLOCATION_RECO.json": "7daa857ed396",
    "fgi_forward.py": "48e32f010c26",
-   "FORWARD_OBS.json": "dddcef896521"
+   "FORWARD_OBS.json": "dddcef896521",
+   "DISTRIBUTIONS.json": "8a58243b23b3"
   },
   "data_date": "2026-12-04"
  },
@@ -3279,7 +3280,7 @@
   },
   "fp12": "f96e70cfcdfc",
   "record": {
-   "first_added": 1,
+   "first_added": 0,
    "late_rows": 0,
    "pending_rows": 0,
    "revisions_added": 0,
@@ -3577,10 +3578,5 @@
   "soon_days": 7,
   "discord_days": 3
  },
- "changes": [
-  "레인 종목 교체: 삭제 SMH·QQQ·SPY·EWZ / 추가 QTOP·BAI",
-  "QTOP 구간: ? → 🟡 보유 유지",
-  "BAI 구간: ? → 🟡 보유 유지",
-  "PDBC 구간: 🔒 매도 불가 → 🟡 보유 유지"
- ]
+ "changes": []
 }
