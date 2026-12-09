@@ -1,14 +1,13 @@
 {
  "order": {
-  "job_id": "2026-12-07@b86be74f1322",
-  "run_id": "gh-48047370470-1",
+  "job_id": "2026-12-08@aa9554913556",
+  "run_id": "gh-48296382895-1",
   "attempts": [
-   "gh-47958310567-1",
-   "gh-48047370470-1"
+   "gh-48296382895-1"
   ],
-  "started_utc": "2026-12-08T00:57:17Z",
+  "started_utc": "2026-12-09T11:56:21Z",
   "input": "MULTI_FGI_2011_2026_input.csv",
-  "input_sha256": "b86be74f1322c3573758cd5e81d1cc7bd00dffdef5b55ae67e23299aaf9b118e",
+  "input_sha256": "aa9554913556f36c993661136e71dd6c42a4de788eb5af58530aaf699803a532",
   "registry_sha256": "7b144cbf103df756b72d83ddad5f3f5645ab3fa8e915474f45a1e830098b15f3",
   "engine_sha256": "be5792347b4828f97703dc5b22f73d27a8cfc1b876c9b6711a530a750959e371",
   "code": {
@@ -34,81 +33,62 @@
    "FORWARD_OBS.json": "dddcef896521",
    "DISTRIBUTIONS.json": "8a58243b23b3"
   },
-  "data_date": "2026-12-07"
+  "data_date": "2026-12-08"
  },
  "stages": {
   "수집": {
    "status": "성공",
    "reason": "완결 세션·R1~R3·소거 금지 통과",
-   "at_utc": "2026-12-08T11:12:18Z",
+   "at_utc": "2026-12-09T11:56:21Z",
    "resumed": false,
-   "sec": 1.48,
+   "sec": 5.48,
    "secrets": []
   },
   "입력검증": {
    "status": "성공",
-   "reason": "입력 최종일 2026-12-07 (1일 경과, 한도 4일)",
-   "at_utc": "2026-12-08T11:12:18Z",
+   "reason": "입력 최종일 2026-12-08 (1일 경과, 한도 4일)",
+   "at_utc": "2026-12-09T11:56:21Z",
    "sec": 0.0,
    "secrets": []
   },
   "시계열": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-12-08T11:12:19Z",
-   "sec": 0.47,
+   "at_utc": "2026-12-09T11:56:22Z",
+   "sec": 0.69,
    "secrets": []
   },
   "실행": {
    "status": "성공",
-   "reason": "자료 2026-12-07 · 종목 3 · 변동 2건 · Discord 는 결과 검증 후 별도 단계",
-   "at_utc": "2026-12-08T00:57:18Z",
-   "sec": 0.05,
-   "secrets": [],
-   "resumed_by": "gh-48047370470-1"
+   "reason": "자료 2026-12-08 · 종목 3 · 변동 0건 · Discord 는 결과 검증 후 별도 단계",
+   "at_utc": "2026-12-09T11:56:23Z",
+   "sec": 0.64,
+   "secrets": []
   },
   "결과검증": {
    "status": "성공",
    "reason": "12개 항목 통과",
-   "at_utc": "2026-12-08T00:57:20Z",
+   "at_utc": "2026-12-09T11:56:25Z",
    "checks": 12,
    "failed": 0,
    "warnings": [],
-   "validated_fp": "88de83ca6c574628c03a9d963ec9b2197cff480f0b7e7d4b776016d63ca772a3",
-   "sec": 0.03,
+   "validated_fp": "da60b19ecaa1703abc88d0fddc27053731858073a3643f8fdef32751dc77db02",
+   "sec": 0.18,
    "secrets": []
   },
   "렌더": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-12-08T11:12:21Z",
-   "sec": 0.1,
+   "at_utc": "2026-12-09T11:56:26Z",
+   "sec": 0.09,
    "secrets": []
   },
   "확정": {
    "status": "성공",
    "reason": "main 에 검증본 저장",
-   "at_utc": "2026-12-08T11:12:23Z",
-   "sec": 1.5,
+   "at_utc": "2026-12-09T11:56:28Z",
+   "sec": 1.94,
    "secrets": []
-  },
-  "발행": {
-   "status": "성공",
-   "reason": "",
-   "at_utc": "2026-12-08T00:57:34Z",
-   "sec": 9.8,
-   "secrets": [
-    "PUBLIC_REPO_PAT"
-   ]
-  },
-  "알림": {
-   "status": "성공",
-   "reason": "전송 완료 (메시지 1579663204844306533) 감시 달력: D-2 연준 금리 결정 — 0.25%p 인상 여부 · 점도표의 2027년 경로 / 감시 달력: D-3 미국 11월 소비자물가 — 물가 재상승 여부",
-   "at_utc": "2026-12-08T00:57:37Z",
-   "sec": 0.54,
-   "secrets": [
-    "DISCORD_WEBHOOK_URL"
-   ]
   }
  },
  "overall": {
@@ -118,6 +98,6 @@
   "reason": "",
   "resume_from": "없음 (완료)",
   "resume_note": "같은 작업(job_id)으로 재시도하면 lane-checkpoint 브랜치의 세이브 포인트를 읽어 이미 성공한 단계는 건너뛴다",
-  "at_utc": "2026-12-08T11:12:21Z"
+  "at_utc": "2026-12-09T11:56:26Z"
  }
 }
