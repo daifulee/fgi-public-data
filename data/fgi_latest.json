@@ -1,14 +1,14 @@
 {
- "fetched_utc": "2026-12-14T17:16:45Z",
- "cnn_timestamp": "2026-12-14T17:04:15Z",
+ "fetched_utc": "2026-12-15T13:52:50Z",
+ "cnn_timestamp": "2026-12-15T13:30:46Z",
  "score": 25.1714285714286,
  "rating": "fear",
- "previous_close": 24.4571428571429,
- "previous_1_week": 31.2857142857143,
+ "previous_close": 23.9428571428571,
+ "previous_1_week": 29.2857142857143,
  "previous_1_month": 37.3714285714286,
- "previous_1_year": 39.285714285714285,
+ "previous_1_year": 49.314285714285724,
  "window_last_point": {
-  "cnn_timestamp_utc": "2026-12-14T17:04:15Z",
+  "cnn_timestamp_utc": "2026-12-15T13:30:46Z",
   "FGI": 25.1714
  },
  "note": "score 는 CNN 장중 잠정값일 수 있음. 레인 신호는 입력 CSV 의 완결 세션 값만 사용. 모의 관찰 전용 · 신호 ≠ 자본"
