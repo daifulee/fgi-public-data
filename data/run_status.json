@@ -1,13 +1,13 @@
 {
  "order": {
-  "job_id": "2026-12-11@17938d66b97d",
-  "run_id": "gh-48988960302-1",
+  "job_id": "2026-12-14@39005c660135",
+  "run_id": "gh-49631826741-1",
   "attempts": [
-   "gh-48988960302-1"
+   "gh-49631826741-1"
   ],
-  "started_utc": "2026-12-12T15:02:43Z",
+  "started_utc": "2026-12-15T19:49:23Z",
   "input": "MULTI_FGI_2011_2026_input.csv",
-  "input_sha256": "17938d66b97d9a9cddce8daf83b779893c3dcee8db2a3113fd5e2bf024a75d5b",
+  "input_sha256": "39005c6601359e3459ec44fe81e360930f9d464b2f5f8f0c75099f5698458865",
   "registry_sha256": "7b144cbf103df756b72d83ddad5f3f5645ab3fa8e915474f45a1e830098b15f3",
   "engine_sha256": "be5792347b4828f97703dc5b22f73d27a8cfc1b876c9b6711a530a750959e371",
   "code": {
@@ -33,61 +33,61 @@
    "FORWARD_OBS.json": "dddcef896521",
    "DISTRIBUTIONS.json": "8a58243b23b3"
   },
-  "data_date": "2026-12-11"
+  "data_date": "2026-12-14"
  },
  "stages": {
   "수집": {
    "status": "성공",
    "reason": "완결 세션·R1~R3·소거 금지 통과",
-   "at_utc": "2026-12-12T15:02:43Z",
+   "at_utc": "2026-12-15T19:49:23Z",
    "resumed": false,
-   "sec": 1.65,
+   "sec": 1.41,
    "secrets": []
   },
   "입력검증": {
    "status": "성공",
-   "reason": "입력 최종일 2026-12-11 (1일 경과, 한도 4일)",
-   "at_utc": "2026-12-12T15:02:43Z",
+   "reason": "입력 최종일 2026-12-14 (1일 경과, 한도 4일)",
+   "at_utc": "2026-12-15T19:49:23Z",
    "sec": 0.0,
    "secrets": []
   },
   "시계열": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-12-12T15:02:43Z",
-   "sec": 0.48,
+   "at_utc": "2026-12-15T19:49:24Z",
+   "sec": 0.54,
    "secrets": []
   },
   "실행": {
    "status": "성공",
-   "reason": "자료 2026-12-11 · 종목 3 · 변동 0건 · Discord 는 결과 검증 후 별도 단계",
-   "at_utc": "2026-12-12T15:02:44Z",
-   "sec": 0.61,
+   "reason": "자료 2026-12-14 · 종목 3 · 변동 1건 · Discord 는 결과 검증 후 별도 단계",
+   "at_utc": "2026-12-15T19:49:24Z",
+   "sec": 0.53,
    "secrets": []
   },
   "결과검증": {
    "status": "성공",
    "reason": "12개 항목 통과",
-   "at_utc": "2026-12-12T15:02:45Z",
+   "at_utc": "2026-12-15T19:49:26Z",
    "checks": 12,
    "failed": 0,
    "warnings": [],
-   "validated_fp": "da750c97098a6c9b6267997e151083eed501cfb516b224f82eaea50c01a14e11",
-   "sec": 0.17,
+   "validated_fp": "b6e94ff4fc80ddaebff600fbef7f70fcd213a531e7a453aab8b08e86cce5df93",
+   "sec": 0.15,
    "secrets": []
   },
   "렌더": {
    "status": "성공",
    "reason": "",
-   "at_utc": "2026-12-12T15:02:46Z",
-   "sec": 0.09,
+   "at_utc": "2026-12-15T19:49:27Z",
+   "sec": 0.08,
    "secrets": []
   },
   "확정": {
    "status": "성공",
    "reason": "main 에 검증본 저장",
-   "at_utc": "2026-12-12T15:02:48Z",
-   "sec": 1.59,
+   "at_utc": "2026-12-15T19:49:28Z",
+   "sec": 1.51,
    "secrets": []
   }
  },
@@ -98,6 +98,6 @@
   "reason": "",
   "resume_from": "없음 (완료)",
   "resume_note": "같은 작업(job_id)으로 재시도하면 lane-checkpoint 브랜치의 세이브 포인트를 읽어 이미 성공한 단계는 건너뛴다",
-  "at_utc": "2026-12-12T15:02:46Z"
+  "at_utc": "2026-12-15T19:49:27Z"
  }
 }
