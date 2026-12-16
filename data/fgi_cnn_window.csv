@@ -1,5 +1,4 @@
 cnn_timestamp_utc,FGI,rating
-2025-11-10T00:00:00Z,29.9429,fear
 2025-11-11T00:00:00Z,30.4571,fear
 2025-11-12T00:00:00Z,34.5714,fear
 2025-11-13T00:00:00Z,24.5429,extreme fear
@@ -274,5 +273,6 @@ cnn_timestamp_utc,FGI,rating
 2026-12-10T00:00:00Z,24.4857,extreme fear
 2026-12-11T00:00:00Z,27.8,fear
 2026-12-14T00:00:00Z,25.7714,fear
-2026-12-15T00:00:00Z,23.0571,extreme fear
-2026-12-15T19:44:20Z,23.0286,extreme fear
+2026-12-15T00:00:00Z,22.0571,extreme fear
+2026-12-16T00:00:00Z,22.0571,extreme fear
+2026-12-16T01:00:00Z,22.0571,extreme fear
