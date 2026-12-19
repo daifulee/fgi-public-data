@@ -1,29 +1,29 @@
 {
- "run_utc": "2026-12-17T06:30:24.797492+00:00",
- "data_date": "2026-12-16",
+ "run_utc": "2026-12-19T05:40:30.333117+00:00",
+ "data_date": "2026-12-18",
  "engine": "fgi_engine_v3.py",
  "tickers": {
   "QTOP": {
    "holding": "QTOP",
    "real_holding": null,
    "divergence": null,
-   "fgi": 22.57,
-   "close": 32.75,
-   "ma": 35.79,
-   "vs_ma_pct": -0.085,
-   "late": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2024-12-19, 498세션 경과) / ⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +45.4)",
-   "late_buy": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2024-12-19, 498세션 경과)",
-   "late_sell": "⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +45.4)",
+   "fgi": 40.43,
+   "close": 34.88,
+   "ma": 35.82,
+   "vs_ma_pct": -0.0264,
+   "late": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2024-12-19, 500세션 경과) / ⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +27.6)",
+   "late_buy": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2024-12-19, 500세션 경과)",
+   "late_sell": "⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +27.6)",
    "trend_up": false,
    "trend_ready": true,
    "armed": true,
-   "zone": "🟡 보유 유지 — 게이트는 열렸으나(추세 아래) 심리 공포·중립 · 매도선까지 +45.4",
+   "zone": "🟡 보유 유지 — 게이트는 열렸으나(추세 아래) 심리 공포·중립 · 매도선까지 +27.6",
    "pending": null,
-   "imminence": "매도선 68까지 +45.4 (추세 아래 → 유효)",
-   "equity": 12477.95,
-   "cagr": 0.1083,
+   "imminence": "매도선 68까지 +27.6 (추세 아래 → 유효)",
+   "equity": 13289.11,
+   "cagr": 0.1409,
    "mdd": -0.228,
-   "bh_cagr": 0.1414,
+   "bh_cagr": 0.1749,
    "round_trips": 0,
    "last_trade": {
     "date": "2024-12-20",
@@ -32,9 +32,9 @@
     "sold": "SGOV",
     "bought": "QTOP",
     "reason": "fear",
-    "gross": 10064.362602678444,
-    "fees": 20.118660842754252,
-    "net": 10044.24394183569
+    "gross": 10064.362807500916,
+    "fees": 20.118661252194215,
+    "net": 10044.244146248722
    },
    "rule": "24/68·MA200·재진입63",
    "time_reentry": 63,
@@ -45,23 +45,23 @@
    "holding": "BAI",
    "real_holding": null,
    "divergence": null,
-   "fgi": 22.57,
-   "close": 36.06,
-   "ma": 42.3,
-   "vs_ma_pct": -0.1475,
-   "late": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2024-12-19, 498세션 경과) / ⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +45.4)",
-   "late_buy": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2024-12-19, 498세션 경과)",
-   "late_sell": "⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +45.4)",
+   "fgi": 40.43,
+   "close": 38.98,
+   "ma": 42.35,
+   "vs_ma_pct": -0.0795,
+   "late": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2024-12-19, 500세션 경과) / ⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +27.6)",
+   "late_buy": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2024-12-19, 500세션 경과)",
+   "late_sell": "⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +27.6)",
    "trend_up": false,
    "trend_ready": true,
    "armed": true,
-   "zone": "🟡 보유 유지 — 게이트는 열렸으나(추세 아래) 심리 공포·중립 · 매도선까지 +45.4",
+   "zone": "🟡 보유 유지 — 게이트는 열렸으나(추세 아래) 심리 공포·중립 · 매도선까지 +27.6",
    "pending": null,
-   "imminence": "매도선 68까지 +45.4 (추세 아래 → 유효)",
-   "equity": 13376.19,
-   "cagr": 0.1444,
+   "imminence": "매도선 68까지 +27.6 (추세 아래 → 유효)",
+   "equity": 14459.34,
+   "cagr": 0.1861,
    "mdd": -0.4365,
-   "bh_cagr": 0.1934,
+   "bh_cagr": 0.2368,
    "round_trips": 0,
    "last_trade": {
     "date": "2024-12-20",
@@ -70,9 +70,9 @@
     "sold": "SGOV",
     "bought": "BAI",
     "reason": "fear",
-    "gross": 10067.364122762707,
-    "fees": 20.124660881401724,
-    "net": 10047.239461881305
+    "gross": 10067.36590707548,
+    "fees": 20.124664448243493,
+    "net": 10047.241242627237
    },
    "rule": "24/68·MA200·재진입63",
    "time_reentry": 63,
@@ -83,23 +83,23 @@
    "holding": "PDBC",
    "real_holding": null,
    "divergence": null,
-   "fgi": 22.57,
-   "close": 12.81,
-   "ma": 13.49,
-   "vs_ma_pct": -0.0502,
-   "late": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2025-10-16, 293세션 경과) / ⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +45.4)",
-   "late_buy": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2025-10-16, 293세션 경과)",
-   "late_sell": "⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +45.4)",
+   "fgi": 40.43,
+   "close": 13.06,
+   "ma": 13.5,
+   "vs_ma_pct": -0.0326,
+   "late": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2025-10-16, 295세션 경과) / ⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +27.6)",
+   "late_buy": "🟢 늦은 매수 가능 — 엔진 보유 중, 지연 무관 전액 진입 (신호 2025-10-16, 295세션 경과)",
+   "late_sell": "⛔ 늦은 매도 불가 — 엔진 보유 중, 매도 조건 미성립(매도선 68까지 +27.6)",
    "trend_up": false,
    "trend_ready": true,
    "armed": true,
-   "zone": "🟡 보유 유지 — 게이트는 열렸으나(추세 아래) 심리 공포·중립 · 매도선까지 +45.4",
+   "zone": "🟡 보유 유지 — 게이트는 열렸으나(추세 아래) 심리 공포·중립 · 매도선까지 +27.6",
    "pending": null,
-   "imminence": "매도선 68까지 +45.4 (추세 아래 → 유효)",
-   "equity": 21257.59,
-   "cagr": 0.0642,
+   "imminence": "매도선 68까지 +27.6 (추세 아래 → 유효)",
+   "equity": 21672.49,
+   "cagr": 0.0659,
    "mdd": -0.3409,
-   "bh_cagr": 0.0348,
+   "bh_cagr": 0.0365,
    "round_trips": 11,
    "last_trade": {
     "date": "2025-10-17",
@@ -108,9 +108,9 @@
     "sold": "SGOV",
     "bought": "PDBC",
     "reason": "fear",
-    "gross": 15834.765915299027,
-    "fees": 31.653697064683,
-    "net": 15803.112218234344
+    "gross": 15834.788435904746,
+    "fees": 31.6537420833738,
+    "net": 15803.134693821372
    },
    "rule": "24/68·MA200",
    "time_reentry": null,
@@ -124,14 +124,14 @@
  "real_as_of": null,
  "divergence": [],
  "order": {
-  "job_id": "2026-12-16@6c60f026640a",
-  "run_id": "gh-49992480979-1",
+  "job_id": "2026-12-18@553dab27d0a6",
+  "run_id": "gh-50450068804-1",
   "attempts": [
-   "gh-49992480979-1"
+   "gh-50450068804-1"
   ],
-  "started_utc": "2026-12-17T06:30:24Z",
+  "started_utc": "2026-12-19T05:40:29Z",
   "input": "MULTI_FGI_2011_2026_input.csv",
-  "input_sha256": "6c60f026640a49db6d8e8446fb3f5a5cf4daf7b35b31fcb02bc80ab93fb0d687",
+  "input_sha256": "553dab27d0a6bdc84a91103100fcdac7d43e47f618a3c366eaa9544fb5e4d073",
   "registry_sha256": "7b144cbf103df756b72d83ddad5f3f5645ab3fa8e915474f45a1e830098b15f3",
   "engine_sha256": "be5792347b4828f97703dc5b22f73d27a8cfc1b876c9b6711a530a750959e371",
   "code": {
@@ -157,35 +157,35 @@
    "FORWARD_OBS.json": "dddcef896521",
    "DISTRIBUTIONS.json": "8a58243b23b3"
   },
-  "data_date": "2026-12-16"
+  "data_date": "2026-12-18"
  },
  "crisis_board": {
   "version": "v1.4",
-  "basis_date": "2026-12-16",
+  "basis_date": "2026-12-18",
   "index_proxy": "SPY 조정종가",
   "level": "🟢 평시",
   "level_key": "normal",
   "exposure_cap": 1.0,
-  "close": 696.15,
-  "ma": 733.47,
-  "vs_ma_pct": -0.0509,
-  "below_run": 9,
+  "close": 727.39,
+  "ma": 731.55,
+  "vs_ma_pct": -0.0057,
+  "below_run": 11,
   "above_run": 0,
   "half_days": 80,
   "full_days": 60,
   "recover_days": 20,
-  "cape": 36.0,
+  "cape": 37.72,
   "cape_source": "anchor 2026-11-27 37.84 (실러 공식 2026-10 월값 두 출처 평균 40.42 (thetrading.tools 40.12 · ycharts 40.71) → 11-27 환산) × SPY 종가 비율",
-  "cape_anchor_age_days": 19,
+  "cape_anchor_age_days": 21,
   "cape_ma30": 28.91,
   "cape_mean_all": 17.81,
-  "dev30": 0.2452,
-  "dev_all": 1.0218,
+  "dev30": 0.3047,
+  "dev_all": 1.1184,
   "high_threshold": 0.3,
-  "high_valuation": false,
+  "high_valuation": true,
   "half_since": null,
   "full_since": null,
-  "next": "절반 축소까지 71거래일 · 전량 조건은 고평가 미충족으로 비활성 — 지수가 200일선을 회복하면 계수 초기화",
+  "next": "전량 청산까지 49거래일 (고평가 조건 충족 중 — 지수가 더 내리면 풀릴 수 있음) · 절반 축소까지 69거래일 — 지수가 200일선을 회복하면 계수 초기화",
   "warnings": [],
   "events": [
    {
@@ -249,13 +249,13 @@
   "action_note": "권고는 관찰층의 모의 권고이며 레인 신호·원장·자본에 반영되지 않는다. 고평가 판정을 사건 시작 시점으로 고정하는 정의는 2008·2022년이 모두 전량 매도로 바뀌어 2011년 이후 비용 기준(연 1.0%p)을 넘겨 탈락 — 현행 '그날 종가' 정의 유지",
   "action_scope": "권고 대상: QTOP · BAI / 제외: PDBC(원자재 — 한도 적용 검정에서 낙폭 개선 기준 미달) / 기준 지수 SPY 는 판정에만 쓰고 매매 레인이 아님",
   "full_band": {
-   "low": 726.79,
-   "high": 733.47,
+   "low": 724.77,
+   "high": 731.55,
    "exists": true,
-   "low_vs_close": 0.044,
-   "width_pct": 0.0092,
-   "inside": false,
-   "note": "SPY 가 726.79 이상 733.47 미만(지금 종가 대비 +4.4% ~ +5.4%)에 머무는 동안만 전량 조건이 진행된다 (아래로 내리면 고평가 미충족으로 절반 단계만 남는다)"
+   "low_vs_close": -0.0036,
+   "width_pct": 0.0093,
+   "inside": true,
+   "note": "SPY 가 724.77 이상 731.55 미만(지금 종가 대비 -0.4% ~ +0.6%)에 머무는 동안만 전량 조건이 진행된다 (아래로 내리면 고평가 미충족으로 절반 단계만 남는다)"
   },
   "evidence": "SPY·QQQ·SMH 2000~2026 (2000~2010 프록시 FGI): 통합 연복리/최대낙폭 현행 7.3/−51.3 · 7.4/−73.1 · 12.7/−71.8 → 단계형 8.7/−33.7 · 9.7/−52.7 · 15.4/−43.6, 2011~ 비용 연 0.52/0.32/0.57%p, 26년간 3회 발동(2000 전량 · 2008 절반 · 2022 절반)",
   "limits": "결과를 본 뒤의 사후 설계 · 밸류에이션 축은 2000년 1건이 결정 · 2008년은 절반 보호 · 2020-03형 급락 미회피 · 검정은 S&P 500 지수 기준, 표시는 SPY 조정종가 기준 · 고평가 판정은 그날 종가 기준이라 하락이 깊어지면 풀린다(전량 단계는 극단 고평가에서만 성립: 1930·1937·1960·1966·2000)",
@@ -263,22 +263,22 @@
   "outlook": {
    "active": true,
    "peak_date": "2026-10-06",
-   "peak": 779.09,
+   "peak": 776.56,
    "cross_date": "2026-11-20",
-   "cross_close": 689.81,
-   "sessions_since_cross": 17,
-   "drawdown_now": -0.1065,
+   "cross_close": 687.57,
+   "sessions_since_cross": 19,
+   "drawdown_now": -0.0633,
    "drawdown_max": -0.1162,
-   "low": 688.57,
+   "low": 686.33,
    "low_date": "2026-12-15",
-   "level_m20": 623.27,
-   "level_m30": 545.36,
+   "level_m20": 621.25,
+   "level_m30": 543.59,
    "reached_m20": false,
    "reached_m30": false,
    "valuation_class": "high",
    "valuation_text": "고평가 (교차 직전 달 30년 이격 +40%)",
    "class_key": "high/pending",
-   "class_text": "대기 — 교차 후 17거래일, 60일 연속 조건 판정 전 (남은 창 103거래일)",
+   "class_text": "대기 — 교차 후 19거래일, 60일 연속 조건 판정 전 (남은 창 101거래일)",
    "n": 15,
    "n20": 8,
    "n30": 5,
@@ -312,7 +312,7 @@
  "crisis_shadow": {
   "version": "v1.3",
   "start": "2026-12-04",
-  "basis_date": "2026-12-16",
+  "basis_date": "2026-12-18",
   "tickers": [
    "QTOP",
    "BAI"
@@ -322,13 +322,13 @@
   },
   "by_ticker": {
    "QTOP": {
-    "lane": 0.976009,
-    "shadow": 0.976009,
+    "lane": 1.039457,
+    "shadow": 1.039457,
     "diff": 0.0
    },
    "BAI": {
-    "lane": 0.993662,
-    "shadow": 0.993662,
+    "lane": 1.074125,
+    "shadow": 1.074125,
     "diff": 0.0
    }
   },
@@ -371,9 +371,9 @@
   "ticker": "GLD",
   "basis_date": "2026-12-14",
   "history_last": "2026-12-14",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-18",
   "stale": false,
-  "stale_days": 2,
+  "stale_days": 4,
   "position": "보유",
   "holding": true,
   "action": "보유 유지",
@@ -728,7 +728,7 @@
   ],
   "n_buys": 17,
   "round_trips": 16,
-  "equity": 54183.61,
+  "equity": 54183.64,
   "capital": 10000.0,
   "zone": "🟡 보유 유지 — 청산 조건 미성립 (유가 > 95 · 진입가 −15% · 63세션마다 점수 기준 이하 중 하나면 매도)",
   "imminence": "점수 +2.6 (기준 1.5) · 손절선 290.01까지 -13.5% · 유가 청산선까지 +17.5달러 · 다음 점검까지 45세션",
@@ -741,2310 +741,2310 @@
    {
     "date": "2025-08-22",
     "close": 310.58,
-    "equity": 3.819014,
+    "equity": 3.819016,
     "benchmark": 4.986834,
     "held": 1
    },
    {
     "date": "2025-08-25",
     "close": 309.83,
-    "equity": 3.809791,
+    "equity": 3.809794,
     "benchmark": 4.974791,
     "held": 1
    },
    {
     "date": "2025-08-26",
     "close": 312.08,
-    "equity": 3.837458,
+    "equity": 3.837461,
     "benchmark": 5.010918,
     "held": 1
    },
    {
     "date": "2025-08-27",
     "close": 312.71,
-    "equity": 3.845205,
+    "equity": 3.845207,
     "benchmark": 5.021034,
     "held": 1
    },
    {
     "date": "2025-08-28",
     "close": 315.03,
-    "equity": 3.873733,
+    "equity": 3.873735,
     "benchmark": 5.058285,
     "held": 1
    },
    {
     "date": "2025-08-29",
     "close": 318.07,
-    "equity": 3.911114,
+    "equity": 3.911116,
     "benchmark": 5.107097,
     "held": 1
    },
    {
     "date": "2025-09-02",
     "close": 325.59,
-    "equity": 4.003583,
+    "equity": 4.003585,
     "benchmark": 5.227842,
     "held": 1
    },
    {
     "date": "2025-09-03",
     "close": 328.14,
-    "equity": 4.034938,
+    "equity": 4.034941,
     "benchmark": 5.268786,
     "held": 1
    },
    {
     "date": "2025-09-04",
     "close": 326.69,
-    "equity": 4.017109,
+    "equity": 4.017111,
     "benchmark": 5.245504,
     "held": 1
    },
    {
     "date": "2025-09-05",
     "close": 331.05,
-    "equity": 4.070721,
+    "equity": 4.070723,
     "benchmark": 5.315511,
     "held": 1
    },
    {
     "date": "2025-09-08",
     "close": 334.82,
-    "equity": 4.117078,
+    "equity": 4.117081,
     "benchmark": 5.376044,
     "held": 1
    },
    {
     "date": "2025-09-09",
     "close": 334.06,
-    "equity": 4.107733,
+    "equity": 4.107735,
     "benchmark": 5.363841,
     "held": 1
    },
    {
     "date": "2025-09-10",
     "close": 335.26,
-    "equity": 4.122489,
+    "equity": 4.122491,
     "benchmark": 5.383109,
     "held": 1
    },
    {
     "date": "2025-09-11",
     "close": 334.76,
-    "equity": 4.116341,
+    "equity": 4.116343,
     "benchmark": 5.37508,
     "held": 1
    },
    {
     "date": "2025-09-12",
     "close": 335.42,
-    "equity": 4.124456,
+    "equity": 4.124458,
     "benchmark": 5.385678,
     "held": 1
    },
    {
     "date": "2025-09-15",
     "close": 338.91,
-    "equity": 4.167371,
+    "equity": 4.167373,
     "benchmark": 5.441715,
     "held": 1
    },
    {
     "date": "2025-09-16",
     "close": 339.59,
-    "equity": 4.175732,
+    "equity": 4.175734,
     "benchmark": 5.452633,
     "held": 1
    },
    {
     "date": "2025-09-17",
     "close": 336.97,
-    "equity": 4.143516,
+    "equity": 4.143518,
     "benchmark": 5.410565,
     "held": 1
    },
    {
     "date": "2025-09-18",
     "close": 335.62,
-    "equity": 4.126915,
+    "equity": 4.126918,
     "benchmark": 5.388889,
     "held": 1
    },
    {
     "date": "2025-09-19",
     "close": 339.18,
-    "equity": 4.170691,
+    "equity": 4.170693,
     "benchmark": 5.44605,
     "held": 1
    },
    {
     "date": "2025-09-22",
     "close": 345.05,
-    "equity": 4.24287,
+    "equity": 4.242873,
     "benchmark": 5.540302,
     "held": 1
    },
    {
     "date": "2025-09-23",
     "close": 346.46,
-    "equity": 4.260208,
+    "equity": 4.260211,
     "benchmark": 5.562942,
     "held": 1
    },
    {
     "date": "2025-09-24",
     "close": 343.32,
-    "equity": 4.221598,
+    "equity": 4.2216,
     "benchmark": 5.512524,
     "held": 1
    },
    {
     "date": "2025-09-25",
     "close": 344.75,
-    "equity": 4.239182,
+    "equity": 4.239184,
     "benchmark": 5.535485,
     "held": 1
    },
    {
     "date": "2025-09-26",
     "close": 346.74,
-    "equity": 4.263651,
+    "equity": 4.263654,
     "benchmark": 5.567437,
     "held": 1
    },
    {
     "date": "2025-09-29",
     "close": 352.46,
-    "equity": 4.333987,
+    "equity": 4.333989,
     "benchmark": 5.659281,
     "held": 1
    },
    {
     "date": "2025-09-30",
     "close": 355.47,
-    "equity": 4.370999,
+    "equity": 4.371001,
     "benchmark": 5.707611,
     "held": 1
    },
    {
     "date": "2025-10-01",
     "close": 356.03,
-    "equity": 4.377885,
+    "equity": 4.377887,
     "benchmark": 5.716602,
     "held": 1
    },
    {
     "date": "2025-10-02",
     "close": 354.79,
-    "equity": 4.362637,
+    "equity": 4.36264,
     "benchmark": 5.696692,
     "held": 1
    },
    {
     "date": "2025-10-03",
     "close": 357.64,
-    "equity": 4.397682,
+    "equity": 4.397684,
     "benchmark": 5.742453,
     "held": 1
    },
    {
     "date": "2025-10-06",
     "close": 364.38,
-    "equity": 4.48056,
+    "equity": 4.480562,
     "benchmark": 5.850674,
     "held": 1
    },
    {
     "date": "2025-10-07",
     "close": 366.26,
-    "equity": 4.503677,
+    "equity": 4.503679,
     "benchmark": 5.880861,
     "held": 1
    },
    {
     "date": "2025-10-08",
     "close": 372.3,
-    "equity": 4.577947,
+    "equity": 4.57795,
     "benchmark": 5.977842,
     "held": 1
    },
    {
     "date": "2025-10-09",
     "close": 365.43,
-    "equity": 4.493471,
+    "equity": 4.493473,
     "benchmark": 5.867534,
     "held": 1
    },
    {
     "date": "2025-10-10",
     "close": 369.12,
-    "equity": 4.538845,
+    "equity": 4.538847,
     "benchmark": 5.926782,
     "held": 1
    },
    {
     "date": "2025-10-13",
     "close": 378.09,
-    "equity": 4.649143,
+    "equity": 4.649146,
     "benchmark": 6.070809,
     "held": 1
    },
    {
     "date": "2025-10-14",
     "close": 380.79,
-    "equity": 4.682344,
+    "equity": 4.682346,
     "benchmark": 6.114162,
     "held": 1
    },
    {
     "date": "2025-10-15",
     "close": 387.39,
-    "equity": 4.7635,
+    "equity": 4.763502,
     "benchmark": 6.220135,
     "held": 1
    },
    {
     "date": "2025-10-16",
     "close": 396.45,
-    "equity": 4.874905,
+    "equity": 4.874908,
     "benchmark": 6.365607,
     "held": 1
    },
    {
     "date": "2025-10-17",
     "close": 388.99,
-    "equity": 4.783174,
+    "equity": 4.783177,
     "benchmark": 6.245825,
     "held": 1
    },
    {
     "date": "2025-10-20",
     "close": 403.15,
-    "equity": 4.957291,
+    "equity": 4.957294,
     "benchmark": 6.473186,
     "held": 1
    },
    {
     "date": "2025-10-21",
     "close": 377.24,
-    "equity": 4.638691,
+    "equity": 4.638694,
     "benchmark": 6.057161,
     "held": 1
    },
    {
     "date": "2025-10-22",
     "close": 377.28,
-    "equity": 4.639183,
+    "equity": 4.639186,
     "benchmark": 6.057803,
     "held": 1
    },
    {
     "date": "2025-10-23",
     "close": 378.79,
-    "equity": 4.657751,
+    "equity": 4.657753,
     "benchmark": 6.082049,
     "held": 1
    },
    {
     "date": "2025-10-24",
     "close": 377.52,
-    "equity": 4.642134,
+    "equity": 4.642137,
     "benchmark": 6.061657,
     "held": 1
    },
    {
     "date": "2025-10-27",
     "close": 367.01,
-    "equity": 4.512899,
+    "equity": 4.512902,
     "benchmark": 5.892903,
     "held": 1
    },
    {
     "date": "2025-10-28",
     "close": 364.38,
-    "equity": 4.48056,
+    "equity": 4.480562,
     "benchmark": 5.850674,
     "held": 1
    },
    {
     "date": "2025-10-29",
     "close": 363.0,
-    "equity": 4.463591,
+    "equity": 4.463593,
     "benchmark": 5.828516,
     "held": 1
    },
    {
     "date": "2025-10-30",
     "close": 370.13,
-    "equity": 4.551264,
+    "equity": 4.551267,
     "benchmark": 5.942999,
     "held": 1
    },
    {
     "date": "2025-10-31",
     "close": 368.12,
-    "equity": 4.526548,
+    "equity": 4.526551,
     "benchmark": 5.910726,
     "held": 1
    },
    {
     "date": "2025-11-03",
     "close": 368.78,
-    "equity": 4.534664,
+    "equity": 4.534666,
     "benchmark": 5.921323,
     "held": 1
    },
    {
     "date": "2025-11-04",
     "close": 362.32,
-    "equity": 4.455229,
+    "equity": 4.455232,
     "benchmark": 5.817598,
     "held": 1
    },
    {
     "date": "2025-11-05",
     "close": 366.51,
-    "equity": 4.506751,
+    "equity": 4.506754,
     "benchmark": 5.884875,
     "held": 1
    },
    {
     "date": "2025-11-06",
     "close": 366.07,
-    "equity": 4.501341,
+    "equity": 4.501343,
     "benchmark": 5.87781,
     "held": 1
    },
    {
     "date": "2025-11-07",
     "close": 368.31,
-    "equity": 4.528885,
+    "equity": 4.528887,
     "benchmark": 5.913776,
     "held": 1
    },
    {
     "date": "2025-11-10",
     "close": 378.38,
-    "equity": 4.652709,
+    "equity": 4.652712,
     "benchmark": 6.075466,
     "held": 1
    },
    {
     "date": "2025-11-11",
     "close": 379.87,
-    "equity": 4.671031,
+    "equity": 4.671033,
     "benchmark": 6.09939,
     "held": 1
    },
    {
     "date": "2025-11-12",
     "close": 385.99,
-    "equity": 4.746285,
+    "equity": 4.746287,
     "benchmark": 6.197656,
     "held": 1
    },
    {
     "date": "2025-11-13",
     "close": 382.87,
-    "equity": 4.70792,
+    "equity": 4.707923,
     "benchmark": 6.147559,
     "held": 1
    },
    {
     "date": "2025-11-14",
     "close": 375.96,
-    "equity": 4.622952,
+    "equity": 4.622955,
     "benchmark": 6.036609,
     "held": 1
    },
    {
     "date": "2025-11-17",
     "close": 371.65,
-    "equity": 4.569955,
+    "equity": 4.569957,
     "benchmark": 5.967405,
     "held": 1
    },
    {
     "date": "2025-11-18",
     "close": 374.35,
-    "equity": 4.603155,
+    "equity": 4.603157,
     "benchmark": 6.010758,
     "held": 1
    },
    {
     "date": "2025-11-19",
     "close": 374.96,
-    "equity": 4.610656,
+    "equity": 4.610658,
     "benchmark": 6.020552,
     "held": 1
    },
    {
     "date": "2025-11-20",
     "close": 374.85,
-    "equity": 4.609303,
+    "equity": 4.609306,
     "benchmark": 6.018786,
     "held": 1
    },
    {
     "date": "2025-11-21",
     "close": 374.27,
-    "equity": 4.602171,
+    "equity": 4.602174,
     "benchmark": 6.009473,
     "held": 1
    },
    {
     "date": "2025-11-24",
     "close": 380.2,
-    "equity": 4.675089,
+    "equity": 4.675091,
     "benchmark": 6.104689,
     "held": 1
    },
    {
     "date": "2025-11-25",
     "close": 380.08,
-    "equity": 4.673613,
+    "equity": 4.673616,
     "benchmark": 6.102762,
     "held": 1
    },
    {
     "date": "2025-11-26",
     "close": 383.12,
-    "equity": 4.710994,
+    "equity": 4.710997,
     "benchmark": 6.151574,
     "held": 1
    },
    {
     "date": "2025-11-28",
     "close": 387.88,
-    "equity": 4.769525,
+    "equity": 4.769528,
     "benchmark": 6.228003,
     "held": 1
    },
    {
     "date": "2025-12-01",
     "close": 389.75,
-    "equity": 4.792519,
+    "equity": 4.792522,
     "benchmark": 6.258028,
     "held": 1
    },
    {
     "date": "2025-12-02",
     "close": 387.24,
-    "equity": 4.761655,
+    "equity": 4.761658,
     "benchmark": 6.217726,
     "held": 1
    },
    {
     "date": "2025-12-03",
     "close": 386.88,
-    "equity": 4.757229,
+    "equity": 4.757231,
     "benchmark": 6.211946,
     "held": 1
    },
    {
     "date": "2025-12-04",
     "close": 387.13,
-    "equity": 4.760303,
+    "equity": 4.760305,
     "benchmark": 6.21596,
     "held": 1
    },
    {
     "date": "2025-12-05",
     "close": 386.44,
-    "equity": 4.751818,
+    "equity": 4.751821,
     "benchmark": 6.204881,
     "held": 1
    },
    {
     "date": "2025-12-08",
     "close": 385.42,
-    "equity": 4.739276,
+    "equity": 4.739278,
     "benchmark": 6.188504,
     "held": 1
    },
    {
     "date": "2025-12-09",
     "close": 387.4,
-    "equity": 4.763623,
+    "equity": 4.763625,
     "benchmark": 6.220295,
     "held": 1
    },
    {
     "date": "2025-12-10",
     "close": 389.05,
-    "equity": 4.783912,
+    "equity": 4.783914,
     "benchmark": 6.246789,
     "held": 1
    },
    {
     "date": "2025-12-11",
     "close": 393.24,
-    "equity": 4.835434,
+    "equity": 4.835436,
     "benchmark": 6.314066,
     "held": 1
    },
    {
     "date": "2025-12-12",
     "close": 395.44,
-    "equity": 4.862486,
+    "equity": 4.862488,
     "benchmark": 6.34939,
     "held": 1
    },
    {
     "date": "2025-12-15",
     "close": 395.8,
-    "equity": 4.866912,
+    "equity": 4.866915,
     "benchmark": 6.35517,
     "held": 1
    },
    {
     "date": "2025-12-16",
     "close": 395.89,
-    "equity": 4.868019,
+    "equity": 4.868022,
     "benchmark": 6.356615,
     "held": 1
    },
    {
     "date": "2025-12-17",
     "close": 399.29,
-    "equity": 4.909827,
+    "equity": 4.90983,
     "benchmark": 6.411207,
     "held": 1
    },
    {
     "date": "2025-12-18",
     "close": 398.57,
-    "equity": 4.900973,
+    "equity": 4.900976,
     "benchmark": 6.399647,
     "held": 1
    },
    {
     "date": "2025-12-19",
     "close": 399.02,
-    "equity": 4.906507,
+    "equity": 4.90651,
     "benchmark": 6.406872,
     "held": 1
    },
    {
     "date": "2025-12-22",
     "close": 408.23,
-    "equity": 5.019757,
+    "equity": 5.019759,
     "benchmark": 6.554753,
     "held": 1
    },
    {
     "date": "2025-12-23",
     "close": 413.64,
-    "equity": 5.08628,
+    "equity": 5.086283,
     "benchmark": 6.641618,
     "held": 1
    },
    {
     "date": "2025-12-24",
     "close": 411.93,
-    "equity": 5.065253,
+    "equity": 5.065256,
     "benchmark": 6.614162,
     "held": 1
    },
    {
     "date": "2025-12-26",
     "close": 416.74,
-    "equity": 5.124399,
+    "equity": 5.124402,
     "benchmark": 6.691394,
     "held": 1
    },
    {
     "date": "2025-12-29",
     "close": 398.6,
-    "equity": 4.901342,
+    "equity": 4.901345,
     "benchmark": 6.400128,
     "held": 1
    },
    {
     "date": "2025-12-30",
     "close": 398.89,
-    "equity": 4.904908,
+    "equity": 4.904911,
     "benchmark": 6.404785,
     "held": 1
    },
    {
     "date": "2025-12-31",
     "close": 396.31,
-    "equity": 4.873184,
+    "equity": 4.873186,
     "benchmark": 6.363359,
     "held": 1
    },
    {
     "date": "2026-01-02",
     "close": 398.28,
-    "equity": 4.897407,
+    "equity": 4.89741,
     "benchmark": 6.39499,
     "held": 1
    },
    {
     "date": "2026-01-05",
     "close": 408.76,
-    "equity": 5.026274,
+    "equity": 5.026276,
     "benchmark": 6.563263,
     "held": 1
    },
    {
     "date": "2026-01-06",
     "close": 413.18,
-    "equity": 5.080624,
+    "equity": 5.080627,
     "benchmark": 6.634232,
     "held": 1
    },
    {
     "date": "2026-01-07",
     "close": 409.23,
-    "equity": 5.032053,
+    "equity": 5.032056,
     "benchmark": 6.570809,
     "held": 1
    },
    {
     "date": "2026-01-08",
     "close": 411.49,
-    "equity": 5.059843,
+    "equity": 5.059846,
     "benchmark": 6.607097,
     "held": 1
    },
    {
     "date": "2026-01-09",
     "close": 414.47,
-    "equity": 5.096486,
+    "equity": 5.096489,
     "benchmark": 6.654945,
     "held": 1
    },
    {
     "date": "2026-01-12",
     "close": 422.23,
-    "equity": 5.191906,
+    "equity": 5.191909,
     "benchmark": 6.779544,
     "held": 1
    },
    {
     "date": "2026-01-13",
     "close": 421.63,
-    "equity": 5.184528,
+    "equity": 5.184531,
     "benchmark": 6.76991,
     "held": 1
    },
    {
     "date": "2026-01-14",
     "close": 425.94,
-    "equity": 5.237526,
+    "equity": 5.237529,
     "benchmark": 6.839114,
     "held": 1
    },
    {
     "date": "2026-01-15",
     "close": 423.33,
-    "equity": 5.205432,
+    "equity": 5.205435,
     "benchmark": 6.797206,
     "held": 1
    },
    {
     "date": "2026-01-16",
     "close": 421.29,
-    "equity": 5.180347,
+    "equity": 5.18035,
     "benchmark": 6.764451,
     "held": 1
    },
    {
     "date": "2026-01-20",
     "close": 437.23,
-    "equity": 5.376352,
+    "equity": 5.376355,
     "benchmark": 7.020392,
     "held": 1
    },
    {
     "date": "2026-01-21",
     "close": 443.6,
-    "equity": 5.45468,
+    "equity": 5.454683,
     "benchmark": 7.122672,
     "held": 1
    },
    {
     "date": "2026-01-22",
     "close": 451.79,
-    "equity": 5.555387,
+    "equity": 5.555391,
     "benchmark": 7.254175,
     "held": 1
    },
    {
     "date": "2026-01-23",
     "close": 458.0,
-    "equity": 5.631748,
+    "equity": 5.631751,
     "benchmark": 7.353886,
     "held": 1
    },
    {
     "date": "2026-01-26",
     "close": 464.7,
-    "equity": 5.714134,
+    "equity": 5.714137,
     "benchmark": 7.461464,
     "held": 1
    },
    {
     "date": "2026-01-27",
     "close": 476.1,
-    "equity": 5.854313,
+    "equity": 5.854316,
     "benchmark": 7.644509,
     "held": 1
    },
    {
     "date": "2026-01-28",
     "close": 494.56,
-    "equity": 6.081304,
+    "equity": 6.081308,
     "benchmark": 7.940912,
     "held": 1
    },
    {
     "date": "2026-01-29",
     "close": 495.9,
-    "equity": 6.097781,
+    "equity": 6.097785,
     "benchmark": 7.962428,
     "held": 1
    },
    {
     "date": "2026-01-30",
     "close": 444.95,
-    "equity": 5.47128,
+    "equity": 5.471283,
     "benchmark": 7.144348,
     "held": 1
    },
    {
     "date": "2026-02-02",
     "close": 427.13,
-    "equity": 5.252158,
+    "equity": 5.252161,
     "benchmark": 6.858221,
     "held": 1
    },
    {
     "date": "2026-02-03",
     "close": 454.29,
-    "equity": 5.586128,
+    "equity": 5.586132,
     "benchmark": 7.294316,
     "held": 1
    },
    {
     "date": "2026-02-04",
     "close": 453.97,
-    "equity": 5.582194,
+    "equity": 5.582197,
     "benchmark": 7.289178,
     "held": 1
    },
    {
     "date": "2026-02-05",
     "close": 441.88,
-    "equity": 5.43353,
+    "equity": 5.433533,
     "benchmark": 7.095055,
     "held": 1
    },
    {
     "date": "2026-02-06",
     "close": 455.46,
-    "equity": 5.600515,
+    "equity": 5.600518,
     "benchmark": 7.313102,
     "held": 1
    },
    {
     "date": "2026-02-09",
     "close": 467.03,
-    "equity": 5.742784,
+    "equity": 5.742788,
     "benchmark": 7.498876,
     "held": 1
    },
    {
     "date": "2026-02-10",
     "close": 462.4,
-    "equity": 5.685852,
+    "equity": 5.685855,
     "benchmark": 7.424534,
     "held": 1
    },
    {
     "date": "2026-02-11",
     "close": 467.63,
-    "equity": 5.750162,
+    "equity": 5.750166,
     "benchmark": 7.50851,
     "held": 1
    },
    {
     "date": "2026-02-12",
     "close": 451.39,
-    "equity": 5.550469,
+    "equity": 5.550472,
     "benchmark": 7.247752,
     "held": 1
    },
    {
     "date": "2026-02-13",
     "close": 462.62,
-    "equity": 5.688557,
+    "equity": 5.688561,
     "benchmark": 7.428067,
     "held": 1
    },
    {
     "date": "2026-02-17",
     "close": 448.2,
-    "equity": 5.511243,
+    "equity": 5.511246,
     "benchmark": 7.196532,
     "held": 1
    },
    {
     "date": "2026-02-18",
     "close": 458.28,
-    "equity": 5.635191,
+    "equity": 5.635194,
     "benchmark": 7.358382,
     "held": 1
    },
    {
     "date": "2026-02-19",
     "close": 459.56,
-    "equity": 5.65093,
+    "equity": 5.650934,
     "benchmark": 7.378934,
     "held": 1
    },
    {
     "date": "2026-02-20",
     "close": 468.62,
-    "equity": 5.762336,
+    "equity": 5.762339,
     "benchmark": 7.524406,
     "held": 1
    },
    {
     "date": "2026-02-23",
     "close": 481.28,
-    "equity": 5.918008,
+    "equity": 5.918011,
     "benchmark": 7.727681,
     "held": 1
    },
    {
     "date": "2026-02-24",
     "close": 474.61,
-    "equity": 5.835991,
+    "equity": 5.835994,
     "benchmark": 7.620584,
     "held": 1
    },
    {
     "date": "2026-02-25",
     "close": 473.42,
-    "equity": 5.821358,
+    "equity": 5.821362,
     "benchmark": 7.601477,
     "held": 1
    },
    {
     "date": "2026-02-26",
     "close": 477.48,
-    "equity": 5.871282,
+    "equity": 5.871285,
     "benchmark": 7.666667,
     "held": 1
    },
    {
     "date": "2026-02-27",
     "close": 483.75,
-    "equity": 5.94838,
+    "equity": 5.948384,
     "benchmark": 7.767341,
     "held": 1
    },
    {
     "date": "2026-03-02",
     "close": 490.0,
-    "equity": 6.025233,
+    "equity": 6.025236,
     "benchmark": 7.867694,
     "held": 1
    },
    {
     "date": "2026-03-03",
     "close": 468.14,
-    "equity": 5.756433,
+    "equity": 5.756437,
     "benchmark": 7.516699,
     "held": 1
    },
    {
     "date": "2026-03-04",
     "close": 471.8,
-    "equity": 5.801438,
+    "equity": 5.801442,
     "benchmark": 7.575466,
     "held": 1
    },
    {
     "date": "2026-03-05",
     "close": 466.13,
-    "equity": 5.731718,
+    "equity": 5.731721,
     "benchmark": 7.484425,
     "held": 1
    },
    {
     "date": "2026-03-06",
     "close": 473.51,
-    "equity": 5.822465,
+    "equity": 5.822468,
     "benchmark": 7.602922,
     "held": 1
    },
    {
     "date": "2026-03-09",
     "close": 472.53,
-    "equity": 5.810415,
+    "equity": 5.810418,
     "benchmark": 7.587187,
     "held": 1
    },
    {
     "date": "2026-03-10",
     "close": 477.86,
-    "equity": 5.875954,
+    "equity": 5.875958,
     "benchmark": 7.672768,
     "held": 1
    },
    {
     "date": "2026-03-11",
     "close": 476.24,
-    "equity": 5.856034,
+    "equity": 5.856038,
     "benchmark": 7.646757,
     "held": 1
    },
    {
     "date": "2026-03-12",
     "close": 466.88,
-    "equity": 5.74094,
+    "equity": 5.740943,
     "benchmark": 7.496468,
     "held": 1
    },
    {
     "date": "2026-03-13",
     "close": 460.84,
-    "equity": 5.661003,
+    "equity": 5.661006,
     "benchmark": 7.399486,
     "held": 0
    },
    {
     "date": "2026-03-16",
     "close": 460.43,
-    "equity": 5.661003,
+    "equity": 5.661006,
     "benchmark": 7.392903,
     "held": 0
    },
    {
     "date": "2026-03-17",
     "close": 459.27,
-    "equity": 5.662131,
+    "equity": 5.662132,
     "benchmark": 7.374277,
     "held": 0
    },
    {
     "date": "2026-03-18",
     "close": 444.74,
-    "equity": 5.662694,
+    "equity": 5.662697,
     "benchmark": 7.140976,
     "held": 0
    },
    {
     "date": "2026-03-19",
     "close": 426.41,
-    "equity": 5.662694,
+    "equity": 5.662697,
     "benchmark": 6.84666,
     "held": 0
    },
    {
     "date": "2026-03-20",
     "close": 413.38,
-    "equity": 5.664383,
+    "equity": 5.664385,
     "benchmark": 6.637444,
     "held": 0
    },
    {
     "date": "2026-03-23",
     "close": 404.04,
-    "equity": 5.664383,
+    "equity": 5.664385,
     "benchmark": 6.487476,
     "held": 0
    },
    {
     "date": "2026-03-24",
     "close": 404.13,
-    "equity": 5.666073,
+    "equity": 5.666075,
     "benchmark": 6.488921,
     "held": 0
    },
    {
     "date": "2026-03-25",
     "close": 416.29,
-    "equity": 5.666073,
+    "equity": 5.666075,
     "benchmark": 6.684168,
     "held": 0
    },
    {
     "date": "2026-03-26",
     "close": 400.64,
-    "equity": 5.666636,
+    "equity": 5.666638,
     "benchmark": 6.432884,
     "held": 0
    },
    {
     "date": "2026-03-27",
     "close": 414.7,
-    "equity": 5.668325,
+    "equity": 5.668327,
     "benchmark": 6.658638,
     "held": 0
    },
    {
     "date": "2026-03-30",
     "close": 414.58,
-    "equity": 5.668888,
+    "equity": 5.66889,
     "benchmark": 6.656712,
     "held": 0
    },
    {
     "date": "2026-03-31",
     "close": 430.29,
-    "equity": 5.668888,
+    "equity": 5.66889,
     "benchmark": 6.90896,
     "held": 0
    },
    {
     "date": "2026-04-01",
     "close": 437.82,
-    "equity": 5.670188,
+    "equity": 5.670189,
     "benchmark": 7.029865,
     "held": 0
    },
    {
     "date": "2026-04-02",
     "close": 429.41,
-    "equity": 5.672447,
+    "equity": 5.672449,
     "benchmark": 6.89483,
     "held": 0
    },
    {
     "date": "2026-04-06",
     "close": 427.65,
-    "equity": 5.673012,
+    "equity": 5.673013,
     "benchmark": 6.86657,
     "held": 0
    },
    {
     "date": "2026-04-07",
     "close": 431.81,
-    "equity": 5.673576,
+    "equity": 5.673578,
     "benchmark": 6.933365,
     "held": 0
    },
    {
     "date": "2026-04-08",
     "close": 434.53,
-    "equity": 5.673576,
+    "equity": 5.673578,
     "benchmark": 6.977039,
     "held": 0
    },
    {
     "date": "2026-04-09",
     "close": 437.91,
-    "equity": 5.674142,
+    "equity": 5.674143,
     "benchmark": 7.03131,
     "held": 0
    },
    {
     "date": "2026-04-10",
     "close": 437.13,
-    "equity": 5.6764,
+    "equity": 5.676403,
     "benchmark": 7.018786,
     "held": 0
    },
    {
     "date": "2026-04-13",
     "close": 435.36,
-    "equity": 5.676965,
+    "equity": 5.676967,
     "benchmark": 6.990366,
     "held": 0
    },
    {
     "date": "2026-04-14",
     "close": 445.09,
-    "equity": 5.676965,
+    "equity": 5.676967,
     "benchmark": 7.146596,
     "held": 0
    },
    {
     "date": "2026-04-15",
     "close": 440.46,
-    "equity": 5.678095,
+    "equity": 5.678096,
     "benchmark": 7.072254,
     "held": 0
    },
    {
     "date": "2026-04-16",
     "close": 440.08,
-    "equity": 5.678095,
+    "equity": 5.678096,
     "benchmark": 7.066153,
     "held": 0
    },
    {
     "date": "2026-04-17",
     "close": 445.93,
-    "equity": 5.679789,
+    "equity": 5.679791,
     "benchmark": 7.160083,
     "held": 0
    },
    {
     "date": "2026-04-20",
     "close": 442.09,
-    "equity": 5.674673,
+    "equity": 5.674676,
     "benchmark": 7.098426,
     "held": 1
    },
    {
     "date": "2026-04-21",
     "close": 429.57,
-    "equity": 5.513966,
+    "equity": 5.513969,
     "benchmark": 6.897399,
     "held": 1
    },
    {
     "date": "2026-04-22",
     "close": 435.26,
-    "equity": 5.587003,
+    "equity": 5.587006,
     "benchmark": 6.98876,
     "held": 1
    },
    {
     "date": "2026-04-23",
     "close": 431.04,
-    "equity": 5.532835,
+    "equity": 5.532838,
     "benchmark": 6.921002,
     "held": 1
    },
    {
     "date": "2026-04-24",
     "close": 433.25,
-    "equity": 5.555642,
+    "equity": 5.555645,
     "benchmark": 6.956487,
     "held": 0
    },
    {
     "date": "2026-04-27",
     "close": 429.89,
-    "equity": 5.555642,
+    "equity": 5.555645,
     "benchmark": 6.902537,
     "held": 0
    },
    {
     "date": "2026-04-28",
     "close": 421.91,
-    "equity": 5.556745,
+    "equity": 5.556748,
     "benchmark": 6.774406,
     "held": 0
    },
    {
     "date": "2026-04-29",
     "close": 417.41,
-    "equity": 5.557297,
+    "equity": 5.557301,
     "benchmark": 6.702152,
     "held": 0
    },
    {
     "date": "2026-04-30",
     "close": 423.66,
-    "equity": 5.557297,
+    "equity": 5.557301,
     "benchmark": 6.802505,
     "held": 0
    },
    {
     "date": "2026-05-01",
     "close": 423.18,
-    "equity": 5.559402,
+    "equity": 5.559404,
     "benchmark": 6.794798,
     "held": 0
    },
    {
     "date": "2026-05-04",
     "close": 414.71,
-    "equity": 5.559955,
+    "equity": 5.559958,
     "benchmark": 6.658799,
     "held": 0
    },
    {
     "date": "2026-05-05",
     "close": 418.27,
-    "equity": 5.560509,
+    "equity": 5.560512,
     "benchmark": 6.71596,
     "held": 0
    },
    {
     "date": "2026-05-06",
     "close": 430.96,
-    "equity": 5.561062,
+    "equity": 5.561066,
     "benchmark": 6.919717,
     "held": 0
    },
    {
     "date": "2026-05-07",
     "close": 431.68,
-    "equity": 5.561615,
+    "equity": 5.561619,
     "benchmark": 6.931278,
     "held": 0
    },
    {
     "date": "2026-05-08",
     "close": 433.77,
-    "equity": 5.563277,
+    "equity": 5.56328,
     "benchmark": 6.964836,
     "held": 0
    },
    {
     "date": "2026-05-11",
     "close": 434.65,
-    "equity": 5.563831,
+    "equity": 5.563834,
     "benchmark": 6.978966,
     "held": 0
    },
    {
     "date": "2026-05-12",
     "close": 432.93,
-    "equity": 5.564384,
+    "equity": 5.564387,
     "benchmark": 6.951349,
     "held": 0
    },
    {
     "date": "2026-05-13",
     "close": 430.5,
-    "equity": 5.564938,
+    "equity": 5.564941,
     "benchmark": 6.912331,
     "held": 0
    },
    {
     "date": "2026-05-14",
     "close": 427.21,
-    "equity": 5.565492,
+    "equity": 5.565495,
     "benchmark": 6.859505,
     "held": 0
    },
    {
     "date": "2026-05-15",
     "close": 417.29,
-    "equity": 5.567153,
+    "equity": 5.567156,
     "benchmark": 6.700225,
     "held": 0
    },
    {
     "date": "2026-05-18",
     "close": 418.43,
-    "equity": 5.567706,
+    "equity": 5.567709,
     "benchmark": 6.718529,
     "held": 0
    },
    {
     "date": "2026-05-19",
     "close": 411.5,
-    "equity": 5.56826,
+    "equity": 5.568263,
     "benchmark": 6.607258,
     "held": 0
    },
    {
     "date": "2026-05-20",
     "close": 417.4,
-    "equity": 5.568814,
+    "equity": 5.568817,
     "benchmark": 6.701991,
     "held": 0
    },
    {
     "date": "2026-05-21",
     "close": 416.99,
-    "equity": 5.568814,
+    "equity": 5.568817,
     "benchmark": 6.695408,
     "held": 0
    },
    {
     "date": "2026-05-22",
     "close": 413.82,
-    "equity": 5.571582,
+    "equity": 5.571585,
     "benchmark": 6.644509,
     "held": 0
    },
    {
     "date": "2026-05-26",
     "close": 414.0,
-    "equity": 5.572136,
+    "equity": 5.572139,
     "benchmark": 6.647399,
     "held": 0
    },
    {
     "date": "2026-05-27",
     "close": 408.49,
-    "equity": 5.57269,
+    "equity": 5.572693,
     "benchmark": 6.558927,
     "held": 0
    },
    {
     "date": "2026-05-28",
     "close": 412.77,
-    "equity": 5.57269,
+    "equity": 5.572693,
     "benchmark": 6.627649,
     "held": 0
    },
    {
     "date": "2026-05-29",
     "close": 417.12,
-    "equity": 5.573796,
+    "equity": 5.5738,
     "benchmark": 6.697495,
     "held": 0
    },
    {
     "date": "2026-06-01",
     "close": 411.26,
-    "equity": 5.575407,
+    "equity": 5.57541,
     "benchmark": 6.603404,
     "held": 0
    },
    {
     "date": "2026-06-02",
     "close": 411.95,
-    "equity": 5.575407,
+    "equity": 5.57541,
     "benchmark": 6.614483,
     "held": 0
    },
    {
     "date": "2026-06-03",
     "close": 407.87,
-    "equity": 5.575963,
+    "equity": 5.575965,
     "benchmark": 6.548972,
     "held": 0
    },
    {
     "date": "2026-06-04",
     "close": 411.27,
-    "equity": 5.576518,
+    "equity": 5.576521,
     "benchmark": 6.603565,
     "held": 0
    },
    {
     "date": "2026-06-05",
     "close": 396.24,
-    "equity": 5.578184,
+    "equity": 5.578187,
     "benchmark": 6.362235,
     "held": 0
    },
    {
     "date": "2026-06-08",
     "close": 397.27,
-    "equity": 5.578739,
+    "equity": 5.578743,
     "benchmark": 6.378773,
     "held": 0
    },
    {
     "date": "2026-06-09",
     "close": 390.78,
-    "equity": 5.579295,
+    "equity": 5.579297,
     "benchmark": 6.274566,
     "held": 0
    },
    {
     "date": "2026-06-10",
     "close": 374.58,
-    "equity": 5.57985,
+    "equity": 5.579852,
     "benchmark": 6.014451,
     "held": 0
    },
    {
     "date": "2026-06-11",
     "close": 386.32,
-    "equity": 5.580405,
+    "equity": 5.580408,
     "benchmark": 6.202954,
     "held": 0
    },
    {
     "date": "2026-06-12",
     "close": 386.54,
-    "equity": 5.581516,
+    "equity": 5.581519,
     "benchmark": 6.206487,
     "held": 0
    },
    {
     "date": "2026-06-15",
     "close": 396.55,
-    "equity": 5.577044,
+    "equity": 5.577047,
     "benchmark": 6.367213,
     "held": 1
    },
    {
     "date": "2026-06-16",
     "close": 397.63,
-    "equity": 5.592233,
+    "equity": 5.592236,
     "benchmark": 6.384554,
     "held": 1
    },
    {
     "date": "2026-06-17",
     "close": 388.6,
-    "equity": 5.465236,
+    "equity": 5.465239,
     "benchmark": 6.239563,
     "held": 1
    },
    {
     "date": "2026-06-18",
     "close": 387.12,
-    "equity": 5.444421,
+    "equity": 5.444424,
     "benchmark": 6.2158,
     "held": 1
    },
    {
     "date": "2026-06-22",
     "close": 384.59,
-    "equity": 5.408839,
+    "equity": 5.408842,
     "benchmark": 6.175177,
     "held": 1
    },
    {
     "date": "2026-06-23",
     "close": 377.32,
-    "equity": 5.306595,
+    "equity": 5.306598,
     "benchmark": 6.058446,
     "held": 1
    },
    {
     "date": "2026-06-24",
     "close": 365.92,
-    "equity": 5.146266,
+    "equity": 5.146269,
     "benchmark": 5.875401,
     "held": 1
    },
    {
     "date": "2026-06-25",
     "close": 369.46,
-    "equity": 5.196052,
+    "equity": 5.196055,
     "benchmark": 5.932241,
     "held": 1
    },
    {
     "date": "2026-06-26",
     "close": 373.63,
-    "equity": 5.254699,
+    "equity": 5.254702,
     "benchmark": 5.999197,
     "held": 1
    },
    {
     "date": "2026-06-29",
     "close": 368.58,
-    "equity": 5.183676,
+    "equity": 5.183679,
     "benchmark": 5.918112,
     "held": 1
    },
    {
     "date": "2026-06-30",
     "close": 368.38,
-    "equity": 5.180863,
+    "equity": 5.180866,
     "benchmark": 5.9149,
     "held": 1
    },
    {
     "date": "2026-07-01",
     "close": 370.6,
-    "equity": 5.212085,
+    "equity": 5.212088,
     "benchmark": 5.950546,
     "held": 1
    },
    {
     "date": "2026-07-02",
     "close": 378.13,
-    "equity": 5.317986,
+    "equity": 5.31799,
     "benchmark": 6.071452,
     "held": 1
    },
    {
     "date": "2026-07-06",
     "close": 382.13,
-    "equity": 5.374242,
+    "equity": 5.374245,
     "benchmark": 6.135678,
     "held": 1
    },
    {
     "date": "2026-07-07",
     "close": 377.49,
-    "equity": 5.308986,
+    "equity": 5.308989,
     "benchmark": 6.061175,
     "held": 1
    },
    {
     "date": "2026-07-08",
     "close": 374.45,
-    "equity": 5.266231,
+    "equity": 5.266234,
     "benchmark": 6.012364,
     "held": 1
    },
    {
     "date": "2026-07-09",
     "close": 378.18,
-    "equity": 5.31869,
+    "equity": 5.318693,
     "benchmark": 6.072254,
     "held": 1
    },
    {
     "date": "2026-07-10",
     "close": 377.01,
-    "equity": 5.302235,
+    "equity": 5.302238,
     "benchmark": 6.053468,
     "held": 1
    },
    {
     "date": "2026-07-13",
     "close": 367.13,
-    "equity": 5.163283,
+    "equity": 5.163286,
     "benchmark": 5.89483,
     "held": 1
    },
    {
     "date": "2026-07-14",
     "close": 372.15,
-    "equity": 5.233884,
+    "equity": 5.233887,
     "benchmark": 5.975434,
     "held": 1
    },
    {
     "date": "2026-07-15",
     "close": 372.35,
-    "equity": 5.236697,
+    "equity": 5.2367,
     "benchmark": 5.978645,
     "held": 1
    },
    {
     "date": "2026-07-16",
     "close": 364.96,
-    "equity": 5.132765,
+    "equity": 5.132768,
     "benchmark": 5.859987,
     "held": 1
    },
    {
     "date": "2026-07-17",
     "close": 368.41,
-    "equity": 5.181285,
+    "equity": 5.181288,
     "benchmark": 5.915382,
     "held": 1
    },
    {
     "date": "2026-07-20",
     "close": 367.6,
-    "equity": 5.169893,
+    "equity": 5.169896,
     "benchmark": 5.902376,
     "held": 1
    },
    {
     "date": "2026-07-21",
     "close": 374.81,
-    "equity": 5.271294,
+    "equity": 5.271297,
     "benchmark": 6.018144,
     "held": 1
    },
    {
     "date": "2026-07-22",
     "close": 379.12,
-    "equity": 5.33191,
+    "equity": 5.331913,
     "benchmark": 6.087347,
     "held": 1
    },
    {
     "date": "2026-07-23",
     "close": 371.52,
-    "equity": 5.225024,
+    "equity": 5.225027,
     "benchmark": 5.965318,
     "held": 1
    },
    {
     "date": "2026-07-24",
     "close": 371.9,
-    "equity": 5.230368,
+    "equity": 5.230371,
     "benchmark": 5.971419,
     "held": 1
    },
    {
     "date": "2026-07-27",
     "close": 374.63,
-    "equity": 5.268763,
+    "equity": 5.268766,
     "benchmark": 6.015254,
     "held": 1
    },
    {
     "date": "2026-07-28",
     "close": 369.37,
-    "equity": 5.194787,
+    "equity": 5.19479,
     "benchmark": 5.930796,
     "held": 1
    },
    {
     "date": "2026-07-29",
     "close": 371.08,
-    "equity": 5.218836,
+    "equity": 5.218839,
     "benchmark": 5.958253,
     "held": 1
    },
    {
     "date": "2026-07-30",
     "close": 377.16,
-    "equity": 5.304344,
+    "equity": 5.304348,
     "benchmark": 6.055877,
     "held": 1
    },
    {
     "date": "2026-07-31",
     "close": 371.54,
-    "equity": 5.225305,
+    "equity": 5.225308,
     "benchmark": 5.965639,
     "held": 1
    },
    {
     "date": "2026-08-03",
     "close": 371.71,
-    "equity": 5.227696,
+    "equity": 5.227699,
     "benchmark": 5.968369,
     "held": 1
    },
    {
     "date": "2026-08-04",
     "close": 374.16,
-    "equity": 5.262153,
+    "equity": 5.262156,
     "benchmark": 6.007707,
     "held": 1
    },
    {
     "date": "2026-08-05",
     "close": 389.64,
-    "equity": 5.479862,
+    "equity": 5.479865,
     "benchmark": 6.256262,
     "held": 1
    },
    {
     "date": "2026-08-06",
     "close": 389.67,
-    "equity": 5.480284,
+    "equity": 5.480287,
     "benchmark": 6.256744,
     "held": 1
    },
    {
     "date": "2026-08-07",
     "close": 398.47,
-    "equity": 5.604046,
+    "equity": 5.60405,
     "benchmark": 6.398041,
     "held": 1
    },
    {
     "date": "2026-08-10",
     "close": 402.54,
-    "equity": 5.661287,
+    "equity": 5.66129,
     "benchmark": 6.463391,
     "held": 1
    },
    {
     "date": "2026-08-11",
     "close": 400.96,
-    "equity": 5.639066,
+    "equity": 5.639069,
     "benchmark": 6.438022,
     "held": 1
    },
    {
     "date": "2026-08-12",
     "close": 404.92,
-    "equity": 5.694759,
+    "equity": 5.694762,
     "benchmark": 6.501606,
     "held": 1
    },
    {
     "date": "2026-08-13",
     "close": 398.96,
-    "equity": 5.610938,
+    "equity": 5.610941,
     "benchmark": 6.405909,
     "held": 1
    },
    {
     "date": "2026-08-14",
     "close": 401.48,
-    "equity": 5.646379,
+    "equity": 5.646382,
     "benchmark": 6.446371,
     "held": 1
    },
    {
     "date": "2026-08-17",
     "close": 405.49,
-    "equity": 5.702775,
+    "equity": 5.702778,
     "benchmark": 6.510758,
     "held": 1
    },
    {
     "date": "2026-08-18",
     "close": 398.55,
-    "equity": 5.605172,
+    "equity": 5.605175,
     "benchmark": 6.399326,
     "held": 1
    },
    {
     "date": "2026-08-19",
     "close": 413.84,
-    "equity": 5.820209,
+    "equity": 5.820212,
     "benchmark": 6.64483,
     "held": 1
    },
    {
     "date": "2026-08-20",
     "close": 415.26,
-    "equity": 5.840179,
+    "equity": 5.840183,
     "benchmark": 6.66763,
     "held": 1
    },
    {
     "date": "2026-08-21",
     "close": 423.36,
-    "equity": 5.954097,
+    "equity": 5.954101,
     "benchmark": 6.797688,
     "held": 1
    },
    {
     "date": "2026-08-24",
     "close": 426.69,
-    "equity": 6.00093,
+    "equity": 6.000933,
     "benchmark": 6.851156,
     "held": 1
    },
    {
     "date": "2026-08-25",
     "close": 428.07,
-    "equity": 6.020338,
+    "equity": 6.020342,
     "benchmark": 6.873314,
     "held": 1
    },
    {
     "date": "2026-08-26",
     "close": 421.32,
-    "equity": 5.925407,
+    "equity": 5.92541,
     "benchmark": 6.764933,
     "held": 1
    },
    {
     "date": "2026-08-27",
     "close": 422.6,
-    "equity": 5.943409,
+    "equity": 5.943412,
     "benchmark": 6.785485,
     "held": 1
    },
    {
     "date": "2026-08-28",
     "close": 408.89,
-    "equity": 5.750592,
+    "equity": 5.750596,
     "benchmark": 6.56535,
     "held": 1
    },
    {
     "date": "2026-08-31",
     "close": 408.42,
-    "equity": 5.743982,
+    "equity": 5.743986,
     "benchmark": 6.557803,
     "held": 1
    },
    {
     "date": "2026-09-01",
     "close": 396.75,
-    "equity": 5.579856,
+    "equity": 5.57986,
     "benchmark": 6.370424,
     "held": 1
    },
    {
     "date": "2026-09-02",
     "close": 402.78,
-    "equity": 5.664662,
+    "equity": 5.664665,
     "benchmark": 6.467245,
     "held": 1
    },
    {
     "date": "2026-09-03",
     "close": 410.22,
-    "equity": 5.769297,
+    "equity": 5.769301,
     "benchmark": 6.586705,
     "held": 1
    },
    {
     "date": "2026-09-04",
     "close": 406.77,
-    "equity": 5.720777,
+    "equity": 5.72078,
     "benchmark": 6.53131,
     "held": 1
    },
    {
     "date": "2026-09-08",
     "close": 399.72,
-    "equity": 5.621626,
+    "equity": 5.62163,
     "benchmark": 6.418112,
     "held": 1
    },
    {
     "date": "2026-09-09",
     "close": 403.35,
-    "equity": 5.672678,
+    "equity": 5.672682,
     "benchmark": 6.476397,
     "held": 1
    },
    {
     "date": "2026-09-10",
     "close": 396.36,
-    "equity": 5.568797,
+    "equity": 5.5688,
     "benchmark": 6.364162,
     "held": 0
    },
    {
     "date": "2026-09-11",
     "close": 398.77,
-    "equity": 5.569905,
+    "equity": 5.569909,
     "benchmark": 6.402858,
     "held": 0
    },
    {
     "date": "2026-09-14",
     "close": 392.84,
-    "equity": 5.570459,
+    "equity": 5.570463,
     "benchmark": 6.307643,
     "held": 0
    },
    {
     "date": "2026-09-15",
     "close": 394.15,
-    "equity": 5.570459,
+    "equity": 5.570463,
     "benchmark": 6.328677,
     "held": 0
    },
    {
     "date": "2026-09-16",
     "close": 391.74,
-    "equity": 5.571568,
+    "equity": 5.571571,
     "benchmark": 6.289981,
     "held": 0
    },
    {
     "date": "2026-09-17",
     "close": 398.36,
-    "equity": 5.572122,
+    "equity": 5.572125,
     "benchmark": 6.396275,
     "held": 0
    },
    {
     "date": "2026-09-18",
     "close": 401.17,
-    "equity": 5.573784,
+    "equity": 5.573787,
     "benchmark": 6.441394,
     "held": 0
    },
    {
     "date": "2026-09-21",
     "close": 398.38,
-    "equity": 5.574338,
+    "equity": 5.574341,
     "benchmark": 6.396596,
     "held": 0
    },
    {
     "date": "2026-09-22",
     "close": 398.38,
-    "equity": 5.574892,
+    "equity": 5.574896,
     "benchmark": 6.396596,
     "held": 0
    },
    {
     "date": "2026-09-23",
     "close": 392.88,
-    "equity": 5.575446,
+    "equity": 5.57545,
     "benchmark": 6.308285,
     "held": 0
    },
    {
     "date": "2026-09-24",
     "close": 391.69,
-    "equity": 5.575446,
+    "equity": 5.57545,
     "benchmark": 6.289178,
     "held": 0
    },
    {
     "date": "2026-09-25",
     "close": 393.41,
-    "equity": 5.577663,
+    "equity": 5.577666,
     "benchmark": 6.316795,
     "held": 0
    },
    {
     "date": "2026-09-28",
     "close": 377.91,
-    "equity": 5.578217,
+    "equity": 5.57822,
     "benchmark": 6.067919,
     "held": 0
    },
    {
     "date": "2026-09-29",
     "close": 382.89,
-    "equity": 5.578771,
+    "equity": 5.578775,
     "benchmark": 6.147881,
     "held": 0
    },
    {
     "date": "2026-09-30",
     "close": 380.84,
-    "equity": 5.573192,
+    "equity": 5.573196,
     "benchmark": 6.114965,
     "held": 1
    },
    {
     "date": "2026-10-01",
     "close": 382.76,
-    "equity": 5.601289,
+    "equity": 5.601293,
     "benchmark": 6.145793,
     "held": 1
    },
    {
     "date": "2026-10-02",
     "close": 380.14,
-    "equity": 5.562949,
+    "equity": 5.562952,
     "benchmark": 6.103725,
     "held": 1
    },
    {
     "date": "2026-10-05",
     "close": 379.55,
-    "equity": 5.554315,
+    "equity": 5.554318,
     "benchmark": 6.094252,
     "held": 1
    },
    {
     "date": "2026-10-06",
     "close": 382.27,
-    "equity": 5.594119,
+    "equity": 5.594122,
     "benchmark": 6.137925,
     "held": 1
    },
    {
     "date": "2026-10-07",
     "close": 375.88,
-    "equity": 5.500608,
+    "equity": 5.500611,
     "benchmark": 6.035324,
     "held": 1
    },
    {
     "date": "2026-10-08",
     "close": 378.62,
-    "equity": 5.540705,
+    "equity": 5.540708,
     "benchmark": 6.079319,
     "held": 1
    },
    {
     "date": "2026-10-09",
     "close": 384.58,
-    "equity": 5.627923,
+    "equity": 5.627927,
     "benchmark": 6.175016,
     "held": 1
    },
    {
     "date": "2026-10-12",
     "close": 382.15,
-    "equity": 5.592363,
+    "equity": 5.592366,
     "benchmark": 6.135999,
     "held": 1
    },
    {
     "date": "2026-10-13",
     "close": 381.67,
-    "equity": 5.585338,
+    "equity": 5.585342,
     "benchmark": 6.128292,
     "held": 1
    },
    {
     "date": "2026-10-14",
     "close": 375.99,
-    "equity": 5.496715,
+    "equity": 5.496719,
     "benchmark": 6.037091,
     "held": 0
    },
    {
     "date": "2026-10-15",
     "close": 382.71,
-    "equity": 5.497262,
+    "equity": 5.497266,
     "benchmark": 6.14499,
     "held": 0
    },
    {
     "date": "2026-10-16",
     "close": 382.01,
-    "equity": 5.499449,
+    "equity": 5.499452,
     "benchmark": 6.133751,
     "held": 0
    },
    {
     "date": "2026-10-19",
     "close": 379.69,
-    "equity": 5.499449,
+    "equity": 5.499452,
     "benchmark": 6.0965,
     "held": 0
    },
    {
     "date": "2026-10-20",
     "close": 377.65,
-    "equity": 5.500543,
+    "equity": 5.500546,
     "benchmark": 6.063744,
     "held": 0
    },
    {
     "date": "2026-10-21",
     "close": 378.95,
-    "equity": 5.501089,
+    "equity": 5.501092,
     "benchmark": 6.084618,
     "held": 0
    },
    {
     "date": "2026-10-22",
     "close": 369.0,
-    "equity": 5.501089,
+    "equity": 5.501092,
     "benchmark": 5.924855,
     "held": 0
    },
    {
     "date": "2026-10-23",
     "close": 366.61,
-    "equity": 5.503277,
+    "equity": 5.50328,
     "benchmark": 5.88648,
     "held": 0
    },
    {
     "date": "2026-10-26",
     "close": 367.82,
-    "equity": 5.503823,
+    "equity": 5.503826,
     "benchmark": 5.905909,
     "held": 0
    },
    {
     "date": "2026-10-27",
     "close": 372.28,
-    "equity": 5.504369,
+    "equity": 5.504373,
     "benchmark": 5.977521,
     "held": 0
    },
    {
     "date": "2026-10-28",
     "close": 373.51,
-    "equity": 5.505463,
+    "equity": 5.505466,
     "benchmark": 5.99727,
     "held": 0
    },
    {
     "date": "2026-10-29",
     "close": 368.57,
-    "equity": 5.50601,
+    "equity": 5.506013,
     "benchmark": 5.917951,
     "held": 0
    },
    {
     "date": "2026-10-30",
     "close": 355.78,
-    "equity": 5.507103,
+    "equity": 5.507107,
     "benchmark": 5.712588,
     "held": 0
    },
    {
     "date": "2026-11-02",
     "close": 361.65,
-    "equity": 5.508749,
+    "equity": 5.508752,
     "benchmark": 5.80684,
     "held": 0
    },
    {
     "date": "2026-11-03",
     "close": 359.26,
-    "equity": 5.509298,
+    "equity": 5.509301,
     "benchmark": 5.768465,
     "held": 0
    },
    {
     "date": "2026-11-04",
     "close": 372.49,
-    "equity": 5.509846,
+    "equity": 5.509849,
     "benchmark": 5.980893,
     "held": 0
    },
    {
     "date": "2026-11-05",
     "close": 375.49,
-    "equity": 5.509846,
+    "equity": 5.509849,
     "benchmark": 6.029062,
     "held": 0
    },
    {
     "date": "2026-11-06",
     "close": 372.52,
-    "equity": 5.51204,
+    "equity": 5.512043,
     "benchmark": 5.981374,
     "held": 0
    },
    {
     "date": "2026-11-09",
     "close": 379.53,
-    "equity": 5.512588,
+    "equity": 5.512592,
     "benchmark": 6.093931,
     "held": 0
    },
    {
     "date": "2026-11-10",
     "close": 369.36,
-    "equity": 5.514234,
+    "equity": 5.514237,
     "benchmark": 5.930636,
     "held": 0
    },
    {
     "date": "2026-11-11",
     "close": 365.17,
-    "equity": 5.513685,
+    "equity": 5.513689,
     "benchmark": 5.863359,
     "held": 0
    },
    {
     "date": "2026-11-12",
     "close": 354.89,
-    "equity": 5.514234,
+    "equity": 5.514237,
     "benchmark": 5.698298,
     "held": 0
    },
    {
     "date": "2026-11-13",
     "close": 355.45,
-    "equity": 5.515879,
+    "equity": 5.515882,
     "benchmark": 5.70729,
     "held": 0
    },
    {
     "date": "2026-11-16",
     "close": 352.93,
-    "equity": 5.516977,
+    "equity": 5.51698,
     "benchmark": 5.666827,
     "held": 0
    },
    {
     "date": "2026-11-17",
     "close": 352.48,
-    "equity": 5.517525,
+    "equity": 5.517528,
     "benchmark": 5.659602,
     "held": 0
    },
    {
     "date": "2026-11-18",
     "close": 341.19,
-    "equity": 5.512555,
+    "equity": 5.512559,
     "benchmark": 5.478324,
     "held": 1
    },
    {
     "date": "2026-11-19",
     "close": 335.18,
-    "equity": 5.415453,
+    "equity": 5.415456,
     "benchmark": 5.381824,
     "held": 1
    },
    {
     "date": "2026-11-20",
     "close": 322.87,
-    "equity": 5.216562,
+    "equity": 5.216565,
     "benchmark": 5.184168,
     "held": 1
    },
    {
     "date": "2026-11-23",
     "close": 333.02,
-    "equity": 5.380554,
+    "equity": 5.380557,
     "benchmark": 5.347142,
     "held": 1
    },
    {
     "date": "2026-11-24",
     "close": 325.45,
-    "equity": 5.258247,
+    "equity": 5.25825,
     "benchmark": 5.225594,
     "held": 1
    },
    {
     "date": "2026-11-25",
     "close": 327.45,
-    "equity": 5.29056,
+    "equity": 5.290564,
     "benchmark": 5.257707,
     "held": 1
    },
    {
     "date": "2026-11-27",
     "close": 334.4,
-    "equity": 5.40285,
+    "equity": 5.402854,
     "benchmark": 5.3693,
     "held": 1
    },
    {
     "date": "2026-11-30",
     "close": 332.15,
-    "equity": 5.366498,
+    "equity": 5.366501,
     "benchmark": 5.333173,
     "held": 1
    },
    {
     "date": "2026-12-01",
     "close": 330.62,
-    "equity": 5.341778,
+    "equity": 5.341781,
     "benchmark": 5.308606,
     "held": 1
    },
    {
     "date": "2026-12-02",
     "close": 335.41,
-    "equity": 5.419169,
+    "equity": 5.419172,
     "benchmark": 5.385517,
     "held": 1
    },
    {
     "date": "2026-12-03",
     "close": 342.82,
-    "equity": 5.538891,
+    "equity": 5.538895,
     "benchmark": 5.504496,
     "held": 1
    },
    {
     "date": "2026-12-04",
     "close": 346.91,
-    "equity": 5.604973,
+    "equity": 5.604976,
     "benchmark": 5.570167,
     "held": 1
    },
    {
     "date": "2026-12-07",
     "close": 346.38,
-    "equity": 5.596409,
+    "equity": 5.596413,
     "benchmark": 5.561657,
     "held": 1
    },
    {
     "date": "2026-12-08",
     "close": 344.61,
-    "equity": 5.567812,
+    "equity": 5.567815,
     "benchmark": 5.533237,
     "held": 1
    },
    {
     "date": "2026-12-09",
     "close": 352.71,
-    "equity": 5.698682,
+    "equity": 5.698686,
     "benchmark": 5.663295,
     "held": 1
    },
    {
     "date": "2026-12-10",
     "close": 338.14,
-    "equity": 5.463277,
+    "equity": 5.46328,
     "benchmark": 5.429351,
     "held": 1
    },
    {
     "date": "2026-12-11",
     "close": 340.79,
-    "equity": 5.506093,
+    "equity": 5.506096,
     "benchmark": 5.471901,
     "held": 1
    },
    {
     "date": "2026-12-14",
     "close": 335.36,
-    "equity": 5.418361,
+    "equity": 5.418364,
     "benchmark": 5.384714,
     "held": 1
    }
@@ -3100,7 +3100,7 @@
    "GLD": 0.266,
    "SGOV": 0.0
   },
-  "holdings_basis": "2026-12-16"
+  "holdings_basis": "2026-12-18"
  },
  "allocation_reco": {
   "version": "ALLOCATION_RECO_v4",
@@ -3124,7 +3124,7 @@
    "GLD": 0.2498,
    "SGOV": 0.0007
   },
-  "basis": "2026-12-16",
+  "basis": "2026-12-18",
   "rebalance": "월 1회 비율 복원(관찰 기준). 레인이 대기로 바뀌거나 산출에 실패하면 그 몫은 SGOV",
   "evidence": "2016-01~2026-11 월말 재조정·편도 0.10%·초과 샤프(SGOV 차감): 1/N 17.8%/MDD −22.5%/샤프 1.00 · 역변동성 14.3/−18.0/1.05 · 위험균등 12.9/−17.1/1.06 · 최소분산 12.1/−16.3/1.00 · 위험균등 상한 25% 15.9/−19.9/1.05 · 최대 샤프 16.8/−23.9/0.93. 선택 규칙(전체·앞 절반·뒤 절반 샤프 모두 1/N 이상 + 블록 부트스트랩 2,000회 샤프 차이 90% 구간 하한 > 0)을 통과한 후보 없음. 문헌: DeMiguel·Garlappi·Uppal 2009 — 14개 최적화 모델 중 1/N 보다 일관되게 나은 것 없음",
   "base_cash": 0.0007,
@@ -3150,8 +3150,8 @@
  "forward_obs": {
   "version": "FORWARD_OBS_v4",
   "base_date": "2026-12-04",
-  "last_date": "2026-12-16",
-  "sessions": 8,
+  "last_date": "2026-12-18",
+  "sessions": 10,
   "engine": "v3.3",
   "frozen_mismatch": false,
   "waiting": false,
@@ -3165,56 +3165,56 @@
   "lanes": {
    "QTOP": {
     "B0": {
-     "total": -0.024967,
+     "total": 0.038417,
      "mdd": -0.044825,
      "cagr": null
     },
     "B1": {
-     "total": -0.024967,
+     "total": 0.038417,
      "mdd": -0.044825,
      "cagr": null
     },
     "B2": {
-     "total": -0.023991,
+     "total": 0.039457,
      "mdd": -0.043869,
      "cagr": null
     },
     "B3": {
-     "total": -0.023991,
+     "total": 0.039457,
      "mdd": -0.043869,
      "cagr": null
     }
    },
    "BAI": {
     "B0": {
-     "total": -0.007331,
+     "total": 0.073051,
      "mdd": -0.069545,
      "cagr": null
     },
     "B1": {
-     "total": -0.007331,
+     "total": 0.073051,
      "mdd": -0.069545,
      "cagr": null
     },
     "B2": {
-     "total": -0.006338,
+     "total": 0.074125,
      "mdd": -0.068614,
      "cagr": null
     },
     "B3": {
-     "total": -0.006338,
+     "total": 0.074125,
      "mdd": -0.068614,
      "cagr": null
     }
    },
    "PDBC": {
     "lane": {
-     "total": -0.037566,
+     "total": -0.018783,
      "mdd": -0.046582,
      "cagr": null
     },
     "hold": {
-     "total": -0.038528,
+     "total": -0.019764,
      "mdd": -0.047535,
      "cagr": null
     }
@@ -3295,7 +3295,7 @@
   "version": "fgi_watch v1.0",
   "calendar": "WATCH_CALENDAR_v1",
   "updated": "2026-11-26",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-18",
   "items": [
    {
     "id": "fomc-2026-12",
@@ -3303,8 +3303,8 @@
     "date_view": "2026-12-09",
     "time_kst": "12-10 04:00",
     "date_confirmed": true,
-    "days": -7,
-    "dday": "D+7",
+    "days": -9,
+    "dday": "D+9",
     "state": "지남",
     "group": "금리",
     "title": "연준 금리 결정",
@@ -3320,8 +3320,8 @@
     "date_view": "2026-12-10",
     "time_kst": "",
     "date_confirmed": true,
-    "days": -6,
-    "dday": "D+6",
+    "days": -8,
+    "dday": "D+8",
     "state": "지남",
     "group": "금리",
     "title": "미국 11월 소비자물가",
@@ -3337,8 +3337,8 @@
     "date_view": "2026-12-15",
     "time_kst": "",
     "date_confirmed": true,
-    "days": -1,
-    "dday": "D+1",
+    "days": -3,
+    "dday": "D+3",
     "state": "지남",
     "group": "AI 자금",
     "title": "Anthropic 보호예수 해제 (최대 3.03억 주)",
@@ -3354,8 +3354,8 @@
     "date_view": "2027-01-05",
     "time_kst": "",
     "date_confirmed": true,
-    "days": 20,
-    "dday": "D-20",
+    "days": 18,
+    "dday": "D-18",
     "state": "예정",
     "group": "AI 자금",
     "title": "Anthropic 보호예수 해제 (최대 3.03억 주)",
@@ -3371,8 +3371,8 @@
     "date_view": "2027-01-19",
     "time_kst": "",
     "date_confirmed": true,
-    "days": 34,
-    "dday": "D-34",
+    "days": 32,
+    "dday": "D-32",
     "state": "예정",
     "group": "AI 자금",
     "title": "Anthropic 보호예수 해제 (최대 3.53억 주)",
@@ -3388,8 +3388,8 @@
     "date_view": "2027-01-27",
     "time_kst": "",
     "date_confirmed": true,
-    "days": 42,
-    "dday": "D-42",
+    "days": 40,
+    "dday": "D-40",
     "state": "예정",
     "group": "금리",
     "title": "연준 금리 결정",
@@ -3405,8 +3405,8 @@
     "date_view": "2027-01-28",
     "time_kst": "01-28 22:30",
     "date_confirmed": true,
-    "days": 43,
-    "dday": "D-43",
+    "days": 41,
+    "dday": "D-41",
     "state": "예정",
     "group": "AI 자금",
     "title": "미국 4분기 GDP 속보치",
@@ -3422,8 +3422,8 @@
     "date_view": "2027-02-02",
     "time_kst": "",
     "date_confirmed": true,
-    "days": 48,
-    "dday": "D-48",
+    "days": 46,
+    "dday": "D-46",
     "state": "예정",
     "group": "AI 자금",
     "title": "Anthropic 보호예수 해제 (최대 3.53억 주, 누적 약 16.3억 주)",
@@ -3439,8 +3439,8 @@
     "date_view": "2027-02-03",
     "time_kst": "",
     "date_confirmed": true,
-    "days": 49,
-    "dday": "D-49",
+    "days": 47,
+    "dday": "D-47",
     "state": "예정",
     "group": "국채",
     "title": "재무부 분기 리펀딩 발표",
@@ -3456,8 +3456,8 @@
     "date_view": "2027-03-17",
     "time_kst": "",
     "date_confirmed": true,
-    "days": 91,
-    "dday": "D-91",
+    "days": 89,
+    "dday": "D-89",
     "state": "예정",
     "group": "금리",
     "title": "연준 금리 결정",
@@ -3473,8 +3473,8 @@
     "date_view": "2027-03 (일자 미확인)",
     "time_kst": "",
     "date_confirmed": false,
-    "days": 105,
-    "dday": "약 D-105",
+    "days": 103,
+    "dday": "약 D-103",
     "state": "예정",
     "group": "AI 자금",
     "title": "SoftBank 400억 달러 브리지론 만기",
@@ -3490,8 +3490,8 @@
     "date_view": "2027-05 초 (일자 미확인)",
     "time_kst": "",
     "date_confirmed": false,
-    "days": 140,
-    "dday": "약 D-140",
+    "days": 138,
+    "dday": "약 D-138",
     "state": "예정",
     "group": "국채",
     "title": "재무부 분기 리펀딩 발표",
@@ -3507,8 +3507,8 @@
     "date_view": "2027-05-17",
     "time_kst": "",
     "date_confirmed": true,
-    "days": 152,
-    "dday": "D-152",
+    "days": 150,
+    "dday": "D-150",
     "state": "예정",
     "group": "AI 자금",
     "title": "Anthropic 상장 180일 · 공동창업자 보호예수 해제",
@@ -3524,8 +3524,8 @@
     "date_view": "2027-11-18 (또는 3분기 실적 발표 중 이른 날)",
     "time_kst": "",
     "date_confirmed": true,
-    "days": 337,
-    "dday": "D-337",
+    "days": 335,
+    "dday": "D-335",
     "state": "예정",
     "group": "AI 자금",
     "title": "Anthropic 마지막 보호예수 해제 (최대 19억 주)",
@@ -3541,7 +3541,7 @@
     "date_view": "2027년 중 (시점 미정)",
     "time_kst": "",
     "date_confirmed": false,
-    "days": 380,
+    "days": 378,
     "dday": "시점 미정",
     "state": "예정",
     "group": "AI 자금",
@@ -3559,8 +3559,8 @@
    "date_view": "2027-01-05",
    "time_kst": "",
    "date_confirmed": true,
-   "days": 20,
-   "dday": "D-20",
+   "days": 18,
+   "dday": "D-18",
    "state": "예정",
    "group": "AI 자금",
    "title": "Anthropic 보호예수 해제 (최대 3.03억 주)",
